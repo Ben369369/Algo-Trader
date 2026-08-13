@@ -247,14 +247,17 @@ class TradeExecutor:
             # Sync state from broker when state file is missing or stale
             if not state:
                 entry_price = position.get("avg_entry_price", 0)
+                is_etf = symbol in Config.SECTOR_ETF_SYMBOLS
                 state = {
                     "entry_date":      str(today),
                     "entry_price":     entry_price,
                     "stop_price":      round(entry_price * 0.94, 2),
                     "target_price":    round(entry_price * (1 + Config.MOM_TAKE_PROFIT_PCT), 2),
                     "high_water_mark": entry_price,
-                    "strategy":        "momentum",
+                    "strategy":        "sector_etf" if is_etf else "momentum",
                 }
+                if is_etf:
+                    state["is_sector_etf"] = True
                 self._state[symbol] = state
                 self._save_state()
                 logger.info(f"{symbol}: Initialised missing state from broker position.")
