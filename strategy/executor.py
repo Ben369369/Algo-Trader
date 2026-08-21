@@ -1,10 +1,29 @@
 import json
+import sqlite3
 import datetime
+import numpy as np
 from pathlib import Path
 from utils.logger import logger
 from utils.broker import BrokerConnection
 from strategy.sizer import PositionSizer
 from config.settings import Config
+
+
+def _spy_realized_vol(lookback=15):
+    """Annualized realized vol from SPY closes — used as a VIX proxy."""
+    try:
+        conn = sqlite3.connect(Config.DB_PATH)
+        rows = conn.execute(
+            "SELECT close FROM market_data WHERE symbol='SPY' ORDER BY date DESC LIMIT ?",
+            (lookback + 1,),
+        ).fetchall()
+        conn.close()
+        if len(rows) < lookback:
+            return 0.0
+        closes = np.array([r[0] for r in rows])[::-1]
+        return float(np.diff(np.log(closes)).std() * np.sqrt(252))
+    except Exception:
+        return 0.0
 
 STATE_FILE = Path(__file__).parent.parent / "data" / "positions_state.json"
 
@@ -104,6 +123,15 @@ class TradeExecutor:
             logger.warning(
                 f"Cash ${cash:,.2f} is below the minimum buffer "
                 f"${Config.MIN_CASH_BUFFER:,.0f} — halting new entries to avoid margin."
+            )
+            return []
+
+        # --- VIX guard (SPY realized vol proxy) ---
+        realized_vol = _spy_realized_vol()
+        if realized_vol > Config.VIX_THRESHOLD:
+            logger.warning(
+                f"SPY 15d realized vol {realized_vol:.1%} exceeds threshold "
+                f"{Config.VIX_THRESHOLD:.0%} (VIX ~25 proxy) — halting new entries."
             )
             return []
 
