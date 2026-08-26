@@ -58,6 +58,8 @@ class Config:
     }
     MIN_CASH_BUFFER      = float(os.getenv("MIN_CASH_BUFFER", "5000.0"))  # halt entries if cash falls below this
     VIX_THRESHOLD        = float(os.getenv("VIX_THRESHOLD", "0.20"))     # halt entries if SPY 15d realized vol exceeds this (~VIX 25)
+    PYRAMID_THRESHOLD    = float(os.getenv("PYRAMID_THRESHOLD", "0.08")) # add to winner when unrealized gain exceeds this
+    PYRAMID_ADD_PCT      = float(os.getenv("PYRAMID_ADD_PCT",   "0.50")) # add this fraction of original position size
     ATR_PERIOD           = int(os.getenv("ATR_PERIOD", "14"))
     ATR_STOP_MULT        = float(os.getenv("ATR_STOP_MULT", "2.0"))   # stop = ATR_STOP_MULT x ATR below entry
 

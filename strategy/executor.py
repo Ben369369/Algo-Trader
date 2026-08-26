@@ -300,6 +300,18 @@ class TradeExecutor:
             strategy = state.get("strategy", "momentum")
             params   = _strategy_params(strategy)
 
+            # Pyramid into winner: add once when up >= threshold and signal still BUY
+            if (not is_etf
+                    and not state.get("pyramided", False)
+                    and live_price and state.get("entry_price", 0) > 0):
+                gain_pct = (live_price - state["entry_price"]) / state["entry_price"]
+                if gain_pct >= Config.PYRAMID_THRESHOLD:
+                    ranked_df = ranked_by_strategy.get(strategy)
+                    if ranked_df is not None and not ranked_df.empty:
+                        row = ranked_df[ranked_df["symbol"] == symbol]
+                        if not row.empty and row.iloc[0]["direction"] == "BUY":
+                            self._pyramid(symbol, position, state, live_price, gain_pct)
+
             if is_etf:
                 # Sector ETFs: optional trailing stop only; rebalance handles the rest
                 trail_pct = Config.SECTOR_TRAIL_PCT
@@ -375,6 +387,34 @@ class TradeExecutor:
                 pnl_pct = position["unrealized_plpc"] * 100
                 logger.info(f"Exit signal on {symbol} [{strategy}] — P&L: {pnl_pct:.2f}%")
                 self._exit_position(symbol, position, f"{strategy} sell signal")
+
+    def _pyramid(self, symbol, position, state, live_price, gain_pct):
+        """Add PYRAMID_ADD_PCT more shares to a winning position (fires once)."""
+        account = self.broker.get_account()
+        cash    = float(account["cash"])
+        if cash <= Config.MIN_CASH_BUFFER:
+            logger.info(f"{symbol}: Pyramid skipped — cash at floor.")
+            return
+        add_qty = max(1, int(abs(float(position["qty"])) * Config.PYRAMID_ADD_PCT))
+        cost    = add_qty * live_price
+        if cost > cash - Config.MIN_CASH_BUFFER:
+            add_qty = max(1, int((cash - Config.MIN_CASH_BUFFER) / live_price))
+            cost    = add_qty * live_price
+        if add_qty < 1 or cost > cash - Config.MIN_CASH_BUFFER:
+            logger.info(f"{symbol}: Pyramid skipped — insufficient cash.")
+            return
+        order = self.broker.place_market_order(
+            symbol=symbol, qty=add_qty, side="buy",
+            note=f"pyramid +{gain_pct:.1%}",
+        )
+        if order:
+            state["pyramided"] = True
+            self._state[symbol] = state
+            self._save_state()
+            logger.info(
+                f"{symbol}: Pyramided +{add_qty} shares @ ${live_price:.2f} "
+                f"({gain_pct:.1%} gain)"
+            )
 
     def _exit_position(self, symbol, position, reason):
         """Cancel bracket legs and place a clean market exit."""
