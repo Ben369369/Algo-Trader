@@ -9,16 +9,24 @@ from utils.logger import logger
 
 class MarketScanner:
 
-    def __init__(self):
+    def __init__(self, expected_session=None):
         self.pipeline = DataPipeline()
+        self.expected_session = expected_session
+
+    def _entry_allowed(self, symbol, df):
+        from config.settings import Config
+        fresh = (not self.expected_session or
+                 str(df['timestamp'].iloc[-1])[:10] == self.expected_session)
+        return fresh and not (Config.USE_EARNINGS_FILTER and is_near_earnings(
+            symbol, Config.EARNINGS_DAYS_BEFORE, Config.EARNINGS_DAYS_AFTER))
+
+    def _fresh_signal(self, latest, df):
+        return latest.name == df.index[-1] and (not self.expected_session or
+            str(df['timestamp'].iloc[-1])[:10] == self.expected_session)
 
     def scan_symbol(self, symbol):
         try:
             from config.settings import Config
-            if Config.USE_EARNINGS_FILTER and is_near_earnings(
-                symbol, Config.EARNINGS_DAYS_BEFORE, Config.EARNINGS_DAYS_AFTER
-            ):
-                return None
             df = self.pipeline.get_latest_bars(symbol, n=250)
             if df.empty or len(df) < 210:
                 logger.warning(f"{symbol}: Not enough data for 200-day trend filter")
@@ -34,8 +42,8 @@ class MarketScanner:
                 "macd_hist":    round(latest["macd_hist"], 4),
                 "atr":          round(float(latest["atr"]), 4),
                 "volume_ratio": round(float(latest["volume_ratio"]), 3),
-                "buy_signal":   bool(latest["buy"]),
-                "sell_signal":  bool(latest["sell"]),
+                "buy_signal":   bool(latest["buy"]) and latest.name == df.index[-1] and self._entry_allowed(symbol, df),
+                "sell_signal":  bool(latest["sell"]) and self._fresh_signal(latest, df),
             }
         except Exception as e:
             logger.error(f"{symbol}: Scan failed — {e}")
@@ -61,10 +69,6 @@ class MarketScanner:
     def scan_symbol_momentum(self, symbol, spy_return_20d=None):
         try:
             from config.settings import Config
-            if Config.USE_EARNINGS_FILTER and is_near_earnings(
-                symbol, Config.EARNINGS_DAYS_BEFORE, Config.EARNINGS_DAYS_AFTER
-            ):
-                return None
             # 320 bars so mom_12_1 (needs 252+21) is computable, not just NaN->0
             df = self.pipeline.get_latest_bars(symbol, n=320)
             if df.empty or len(df) < 210:
@@ -83,8 +87,8 @@ class MarketScanner:
                 "bb_position":  round(float(latest["bb_position"]), 3),
                 "near_high_20": bool(latest["near_high_20"]),
                 "mom_12_1":     round(float(latest["mom_12_1"]) if pd.notna(latest["mom_12_1"]) else 0.0, 4),
-                "buy_signal":   bool(latest["buy"]),
-                "sell_signal":  bool(latest["sell"]),
+                "buy_signal":   bool(latest["buy"]) and latest.name == df.index[-1] and self._entry_allowed(symbol, df),
+                "sell_signal":  bool(latest["sell"]) and self._fresh_signal(latest, df),
             }
         except Exception as e:
             logger.error(f"{symbol}: Momentum scan failed -- {e}")

@@ -13,6 +13,14 @@ class Config:
     MAX_RISK_PER_TRADE  = float(os.getenv("MAX_RISK_PER_TRADE", "0.02"))
     MAX_DRAWDOWN_LIMIT  = float(os.getenv("MAX_DRAWDOWN_LIMIT", "0.10"))
     MAX_POSITION_SIZE   = float(os.getenv("MAX_POSITION_SIZE", "0.10"))
+    # Exposure ceilings include pending orders. Existing excess blocks new risk;
+    # positions continue through normal exit/protection rules.
+    MAX_SECTOR_EXPOSURE = float(os.getenv("MAX_SECTOR_EXPOSURE", "0.25"))
+    STOCK_SLEEVE_CAP = float(os.getenv("STOCK_SLEEVE_CAP", "0.55"))
+    SECTOR_SLEEVE_CAP = float(os.getenv("SECTOR_SLEEVE_CAP", "0.45"))
+    ENTRY_LIMIT_BUFFER = float(os.getenv("ENTRY_LIMIT_BUFFER", "0.0025"))
+    ENTRY_ORDER_TTL_SECONDS = int(os.getenv("ENTRY_ORDER_TTL_SECONDS", "300"))
+    NEW_ENTRIES_ENABLED = os.getenv("NEW_ENTRIES_ENABLED", "true").lower() == "true"
     PROJECT_ROOT = Path(__file__).parent.parent
     DATA_DIR     = Path(__file__).parent.parent / "data"
     LOGS_DIR     = Path(__file__).parent.parent / "logs"
@@ -81,6 +89,8 @@ class Config:
     # Legacy fallbacks for positions_state.json entries without a strategy tag
     TRAIL_STOP_PCT       = float(os.getenv("TRAIL_STOP_PCT", "0.10"))
     MAX_HOLD_DAYS        = int(os.getenv("MAX_HOLD_DAYS", "45"))
+    # Stop for adopted positions that arrive with no broker stop order
+    RECOVERED_STOP_PCT   = float(os.getenv("RECOVERED_STOP_PCT", "0.06"))
 
     @classmethod
     def alpaca_base_url(cls):
@@ -131,6 +141,25 @@ class Config:
     @classmethod
     def validate(cls):
         errors = []
+        if cls.ALPACA_MODE not in ('paper', 'live'):
+            errors.append('ALPACA_MODE must be paper or live')
+        import math
+        for name in ('MAX_POSITION_SIZE', 'MAX_RISK_PER_TRADE', 'MAX_DRAWDOWN_LIMIT',
+                     'MAX_SECTOR_EXPOSURE', 'STOCK_SLEEVE_CAP', 'SECTOR_SLEEVE_CAP'):
+            value = getattr(cls, name)
+            if not math.isfinite(value) or not 0 < value <= 1:
+                errors.append(f'{name} must be finite and in (0, 1]')
+        if not math.isfinite(cls.MIN_CASH_BUFFER) or cls.MIN_CASH_BUFFER < 0:
+            errors.append('MIN_CASH_BUFFER must be finite and nonnegative')
+        if not math.isfinite(cls.ENTRY_LIMIT_BUFFER) or not 0 <= cls.ENTRY_LIMIT_BUFFER <= .05:
+            errors.append('ENTRY_LIMIT_BUFFER must be between 0 and 0.05')
+        if not 30 <= cls.ENTRY_ORDER_TTL_SECONDS <= 900:
+            errors.append('ENTRY_ORDER_TTL_SECONDS must be between 30 and 900')
+        if cls.STOCK_SLEEVE_CAP + cls.SECTOR_SLEEVE_CAP > 1.00000001:
+            errors.append('Combined sleeve caps cannot exceed 100%')
+        for name in ('ATR_STOP_MULT', 'VIX_THRESHOLD'):
+            if not math.isfinite(getattr(cls, name)) or getattr(cls, name) <= 0:
+                errors.append(f'{name} must be finite and positive')
         if not cls.ALPACA_API_KEY or cls.ALPACA_API_KEY == "your_api_key_here":
             errors.append("ALPACA_API_KEY is not set in your .env file")
         if not cls.ALPACA_SECRET_KEY or cls.ALPACA_SECRET_KEY == "your_secret_key_here":

@@ -1,5 +1,10 @@
 """
-backtest/engine.py — event-driven daily backtest that mirrors the live system.
+backtest/engine.py — historical daily research approximation.
+
+This legacy model does NOT validate the September 2026 safety release: it
+does not simulate its limit-order lifecycle, shared cash/exposure ceilings,
+or intraday protection. The pipeline description below describes the earlier
+model. Use SAFETY_CHANGES.md for the deployed-design differences.
 
 Simulates the same pipeline main.py runs every morning:
   1. Regime detection on SPY (SMA50/SMA200/RSI) decides which strategy may
@@ -37,7 +42,7 @@ from strategy.signals import SignalDetector
 from strategy.momentum_signals import MomentumSignalDetector
 from strategy.scorer import TradeScorer
 from strategy.sector_rotation import (
-    SECTOR_ETFS, LOOKBACK_3M, LOOKBACK_6M, LOOKBACK_12M, SKIP_DAYS,
+    SECTOR_ETFS, LOOKBACK_3M, LOOKBACK_6M, LOOKBACK_12M, SKIP_DAYS, sector_momentum,
 )
 
 # Transaction cost model
@@ -51,7 +56,7 @@ MAX_ENTRIES_PER_DAY = 5        # live: executor.execute_best(ranked, max_entries
 SECTOR_ALLOC_PCT   = 0.15
 SECTOR_TOP_N       = 3
 SECTOR_REBAL_DAYS  = 25
-SECTOR_MIN_BARS    = LOOKBACK_12M + SKIP_DAYS
+SECTOR_MIN_BARS    = LOOKBACK_12M + SKIP_DAYS + 1
 
 # Index/benchmark symbols never traded as stocks
 _NON_TRADE = {"SPY", "QQQ", "IWM", "DIA", *SECTOR_ETFS}
@@ -196,8 +201,8 @@ class BacktestEngine:
             sub = close[close.index < today]
             if len(sub) < SECTOR_MIN_BARS:
                 continue
-            mom_3m = sub.iloc[-1] / sub.iloc[-(LOOKBACK_3M + SKIP_DAYS)] - 1
-            mom_6m = sub.iloc[-1] / sub.iloc[-(LOOKBACK_6M + SKIP_DAYS)] - 1
+            mom_3m = sector_momentum(sub, LOOKBACK_3M)
+            mom_6m = sector_momentum(sub, LOOKBACK_6M)
             rows.append((sym, (mom_3m + mom_6m) / 2))
         rows.sort(key=lambda r: r[1], reverse=True)
         return rows

@@ -9898,3 +9898,1973 @@ oad.
 2026-07-02 07:50:51 | INFO     | utils.broker:21 | Buying power    : $310,503.46
 2026-07-02 07:50:51 | INFO     | strategy.executor:51 | CAT: Removing stale state — bracket order closed this position.
 2026-07-02 07:50:51 | INFO     | strategy.executor:51 | INTC: Removing stale state — bracket order closed this position.
+2026-07-22 09:30:02 | INFO     | utils.logger:13 | Logger initialized
+2026-07-22 09:30:13 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-07-22 09:30:13 | INFO     | utils.broker:19 | Portfolio value : $103,200.04
+2026-07-22 09:30:13 | INFO     | utils.broker:20 | Cash            : $8,547.33
+2026-07-22 09:30:13 | INFO     | utils.broker:21 | Buying power    : $299,216.91
+2026-07-22 09:30:13 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-07-22 09:30:13 | INFO     | data.pipeline:89 | AAPL: Backfilling 2016-07-24 -> 2023-02-27
+2026-07-22 09:30:14 | INFO     | data.pipeline:115 | AAPL: Stored 651 rows
+2026-07-22 09:30:14 | INFO     | data.pipeline:115 | AAPL: Stored 16 rows
+2026-07-22 09:30:14 | INFO     | data.pipeline:89 | MSFT: Backfilling 2016-07-24 -> 2023-02-27
+2026-07-22 09:30:14 | INFO     | data.pipeline:115 | MSFT: Stored 651 rows
+2026-07-22 09:30:15 | INFO     | data.pipeline:115 | MSFT: Stored 16 rows
+2026-07-22 09:30:15 | INFO     | data.pipeline:89 | GOOGL: Backfilling 2016-07-24 -> 2023-02-27
+2026-07-22 09:30:15 | INFO     | data.pipeline:115 | GOOGL: Stored 651 rows
+2026-07-22 09:30:16 | INFO     | data.pipeline:115 | GOOGL: Stored 16 rows
+2026-07-22 09:30:16 | INFO     | data.pipeline:89 | AMZN: Backfilling 2016-07-24 -> 2023-02-27
+2026-07-22 09:30:16 | INFO     | data.pipeline:115 | AMZN: Stored 651 rows
+2026-07-22 09:30:16 | INFO     | data.pipeline:115 | AMZN: Stored 16 rows
+2026-07-22 09:30:16 | INFO     | data.pipeline:89 | NVDA: Backfilling 2016-07-24 -> 2023-02-27
+2026-07-22 09:30:16 | INFO     | data.pipeline:115 | NVDA: Stored 651 rows
+2026-07-22 09:30:17 | INFO     | data.pipeline:115 | NVDA: Stored 16 rows
+2026-07-22 09:30:17 | INFO     | data.pipeline:89 | META: Backfilling 2016-07-24 -> 2023-02-27
+2026-07-22 09:30:17 | INFO     | data.pipeline:115 | META: Stored 651 rows
+2026-07-22 09:30:17 | INFO     | data.pipeline:115 | META: Stored 16 rows
+2026-07-22 09:30:17 | INFO     | data.pipeline:89 | AMD: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:17 | INFO     | data.pipeline:115 | AMD: Stored 656 rows
+2026-07-22 09:30:17 | INFO     | data.pipeline:115 | AMD: Stored 16 rows
+2026-07-22 09:30:17 | INFO     | data.pipeline:89 | AVGO: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:17 | INFO     | data.pipeline:115 | AVGO: Stored 656 rows
+2026-07-22 09:30:17 | INFO     | data.pipeline:115 | AVGO: Stored 16 rows
+2026-07-22 09:30:17 | INFO     | data.pipeline:89 | INTC: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:17 | INFO     | data.pipeline:115 | INTC: Stored 656 rows
+2026-07-22 09:30:17 | INFO     | data.pipeline:115 | INTC: Stored 16 rows
+2026-07-22 09:30:17 | INFO     | data.pipeline:89 | NOW: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:18 | INFO     | data.pipeline:115 | NOW: Stored 731 rows
+2026-07-22 09:30:18 | INFO     | data.pipeline:115 | NOW: Stored 16 rows
+2026-07-22 09:30:18 | INFO     | data.pipeline:89 | CRWD: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:19 | INFO     | data.pipeline:115 | CRWD: Stored 734 rows
+2026-07-22 09:30:19 | INFO     | data.pipeline:115 | CRWD: Stored 16 rows
+2026-07-22 09:30:19 | INFO     | data.pipeline:89 | CRM: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:19 | INFO     | data.pipeline:115 | CRM: Stored 731 rows
+2026-07-22 09:30:19 | INFO     | data.pipeline:115 | CRM: Stored 16 rows
+2026-07-22 09:30:19 | INFO     | data.pipeline:89 | ORCL: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:19 | INFO     | data.pipeline:115 | ORCL: Stored 731 rows
+2026-07-22 09:30:19 | INFO     | data.pipeline:115 | ORCL: Stored 16 rows
+2026-07-22 09:30:19 | INFO     | data.pipeline:89 | QCOM: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:19 | INFO     | data.pipeline:115 | QCOM: Stored 734 rows
+2026-07-22 09:30:19 | INFO     | data.pipeline:115 | QCOM: Stored 16 rows
+2026-07-22 09:30:19 | INFO     | data.pipeline:89 | AMAT: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:19 | INFO     | data.pipeline:115 | AMAT: Stored 734 rows
+2026-07-22 09:30:19 | INFO     | data.pipeline:115 | AMAT: Stored 16 rows
+2026-07-22 09:30:19 | INFO     | data.pipeline:89 | TSLA: Backfilling 2016-07-24 -> 2023-02-27
+2026-07-22 09:30:20 | INFO     | data.pipeline:115 | TSLA: Stored 651 rows
+2026-07-22 09:30:20 | INFO     | data.pipeline:115 | TSLA: Stored 16 rows
+2026-07-22 09:30:20 | INFO     | data.pipeline:89 | MCD: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:20 | INFO     | data.pipeline:115 | MCD: Stored 653 rows
+2026-07-22 09:30:20 | INFO     | data.pipeline:115 | MCD: Stored 16 rows
+2026-07-22 09:30:20 | INFO     | data.pipeline:89 | KO: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:20 | INFO     | data.pipeline:115 | KO: Stored 654 rows
+2026-07-22 09:30:20 | INFO     | data.pipeline:115 | KO: Stored 16 rows
+2026-07-22 09:30:20 | INFO     | data.pipeline:89 | WMT: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:20 | INFO     | data.pipeline:115 | WMT: Stored 653 rows
+2026-07-22 09:30:20 | INFO     | data.pipeline:115 | WMT: Stored 16 rows
+2026-07-22 09:30:20 | INFO     | data.pipeline:89 | PG: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:20 | INFO     | data.pipeline:115 | PG: Stored 653 rows
+2026-07-22 09:30:20 | INFO     | data.pipeline:115 | PG: Stored 16 rows
+2026-07-22 09:30:20 | INFO     | data.pipeline:89 | COST: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:21 | INFO     | data.pipeline:115 | COST: Stored 734 rows
+2026-07-22 09:30:22 | INFO     | data.pipeline:115 | COST: Stored 16 rows
+2026-07-22 09:30:22 | INFO     | data.pipeline:89 | NKE: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:22 | INFO     | data.pipeline:115 | NKE: Stored 731 rows
+2026-07-22 09:30:22 | INFO     | data.pipeline:115 | NKE: Stored 16 rows
+2026-07-22 09:30:22 | INFO     | data.pipeline:89 | SBUX: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:22 | INFO     | data.pipeline:115 | SBUX: Stored 734 rows
+2026-07-22 09:30:22 | INFO     | data.pipeline:115 | SBUX: Stored 16 rows
+2026-07-22 09:30:22 | INFO     | data.pipeline:89 | TGT: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:22 | INFO     | data.pipeline:115 | TGT: Stored 731 rows
+2026-07-22 09:30:22 | INFO     | data.pipeline:115 | TGT: Stored 16 rows
+2026-07-22 09:30:22 | INFO     | data.pipeline:89 | LULU: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:23 | INFO     | data.pipeline:115 | LULU: Stored 734 rows
+2026-07-22 09:30:23 | INFO     | data.pipeline:115 | LULU: Stored 16 rows
+2026-07-22 09:30:23 | INFO     | data.pipeline:89 | JPM: Backfilling 2016-07-24 -> 2023-02-27
+2026-07-22 09:30:23 | INFO     | data.pipeline:115 | JPM: Stored 648 rows
+2026-07-22 09:30:23 | INFO     | data.pipeline:115 | JPM: Stored 16 rows
+2026-07-22 09:30:23 | INFO     | data.pipeline:89 | BAC: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:23 | INFO     | data.pipeline:115 | BAC: Stored 653 rows
+2026-07-22 09:30:24 | INFO     | data.pipeline:115 | BAC: Stored 16 rows
+2026-07-22 09:30:24 | INFO     | data.pipeline:89 | GS: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:24 | INFO     | data.pipeline:115 | GS: Stored 653 rows
+2026-07-22 09:30:24 | INFO     | data.pipeline:115 | GS: Stored 16 rows
+2026-07-22 09:30:24 | INFO     | data.pipeline:89 | V: Backfilling 2016-07-24 -> 2023-02-27
+2026-07-22 09:30:24 | INFO     | data.pipeline:115 | V: Stored 648 rows
+2026-07-22 09:30:24 | INFO     | data.pipeline:115 | V: Stored 16 rows
+2026-07-22 09:30:24 | INFO     | data.pipeline:89 | WFC: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:24 | INFO     | data.pipeline:115 | WFC: Stored 653 rows
+2026-07-22 09:30:24 | INFO     | data.pipeline:115 | WFC: Stored 16 rows
+2026-07-22 09:30:24 | INFO     | data.pipeline:89 | MS: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:25 | INFO     | data.pipeline:115 | MS: Stored 731 rows
+2026-07-22 09:30:25 | INFO     | data.pipeline:115 | MS: Stored 16 rows
+2026-07-22 09:30:25 | INFO     | data.pipeline:89 | AXP: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:26 | INFO     | data.pipeline:115 | AXP: Stored 731 rows
+2026-07-22 09:30:26 | INFO     | data.pipeline:115 | AXP: Stored 16 rows
+2026-07-22 09:30:26 | INFO     | data.pipeline:89 | C: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:26 | INFO     | data.pipeline:115 | C: Stored 731 rows
+2026-07-22 09:30:27 | INFO     | data.pipeline:115 | C: Stored 16 rows
+2026-07-22 09:30:27 | INFO     | data.pipeline:89 | BLK: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:27 | INFO     | data.pipeline:115 | BLK: Stored 731 rows
+2026-07-22 09:30:28 | INFO     | data.pipeline:115 | BLK: Stored 16 rows
+2026-07-22 09:30:28 | INFO     | data.pipeline:89 | CME: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:28 | INFO     | data.pipeline:115 | CME: Stored 734 rows
+2026-07-22 09:30:28 | INFO     | data.pipeline:115 | CME: Stored 16 rows
+2026-07-22 09:30:28 | INFO     | data.pipeline:89 | JNJ: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:28 | INFO     | data.pipeline:115 | JNJ: Stored 653 rows
+2026-07-22 09:30:28 | INFO     | data.pipeline:115 | JNJ: Stored 16 rows
+2026-07-22 09:30:28 | INFO     | data.pipeline:89 | PFE: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:28 | INFO     | data.pipeline:115 | PFE: Stored 653 rows
+2026-07-22 09:30:28 | INFO     | data.pipeline:115 | PFE: Stored 16 rows
+2026-07-22 09:30:28 | INFO     | data.pipeline:89 | UNH: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:29 | INFO     | data.pipeline:115 | UNH: Stored 653 rows
+2026-07-22 09:30:29 | INFO     | data.pipeline:115 | UNH: Stored 16 rows
+2026-07-22 09:30:29 | INFO     | data.pipeline:89 | MRK: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:29 | INFO     | data.pipeline:115 | MRK: Stored 731 rows
+2026-07-22 09:30:29 | INFO     | data.pipeline:115 | MRK: Stored 16 rows
+2026-07-22 09:30:29 | INFO     | data.pipeline:89 | ABBV: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:29 | INFO     | data.pipeline:115 | ABBV: Stored 732 rows
+2026-07-22 09:30:29 | INFO     | data.pipeline:115 | ABBV: Stored 16 rows
+2026-07-22 09:30:29 | INFO     | data.pipeline:89 | TMO: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:29 | INFO     | data.pipeline:115 | TMO: Stored 731 rows
+2026-07-22 09:30:29 | INFO     | data.pipeline:115 | TMO: Stored 16 rows
+2026-07-22 09:30:29 | INFO     | data.pipeline:89 | ISRG: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:30 | INFO     | data.pipeline:115 | ISRG: Stored 734 rows
+2026-07-22 09:30:30 | INFO     | data.pipeline:115 | ISRG: Stored 16 rows
+2026-07-22 09:30:30 | INFO     | data.pipeline:89 | DHR: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:30 | INFO     | data.pipeline:115 | DHR: Stored 731 rows
+2026-07-22 09:30:30 | INFO     | data.pipeline:115 | DHR: Stored 16 rows
+2026-07-22 09:30:30 | INFO     | data.pipeline:89 | CAT: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:30 | INFO     | data.pipeline:115 | CAT: Stored 653 rows
+2026-07-22 09:30:30 | INFO     | data.pipeline:115 | CAT: Stored 16 rows
+2026-07-22 09:30:30 | INFO     | data.pipeline:89 | BA: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:30 | INFO     | data.pipeline:115 | BA: Stored 653 rows
+2026-07-22 09:30:31 | INFO     | data.pipeline:115 | BA: Stored 16 rows
+2026-07-22 09:30:31 | INFO     | data.pipeline:89 | HON: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:31 | INFO     | data.pipeline:115 | HON: Stored 655 rows
+2026-07-22 09:30:31 | INFO     | data.pipeline:115 | HON: Stored 16 rows
+2026-07-22 09:30:31 | INFO     | data.pipeline:89 | GE: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:31 | INFO     | data.pipeline:115 | GE: Stored 732 rows
+2026-07-22 09:30:31 | INFO     | data.pipeline:115 | GE: Stored 16 rows
+2026-07-22 09:30:31 | INFO     | data.pipeline:89 | LMT: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:31 | INFO     | data.pipeline:115 | LMT: Stored 731 rows
+2026-07-22 09:30:31 | INFO     | data.pipeline:115 | LMT: Stored 16 rows
+2026-07-22 09:30:31 | INFO     | data.pipeline:89 | RTX: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:31 | INFO     | data.pipeline:115 | RTX: Stored 731 rows
+2026-07-22 09:30:31 | INFO     | data.pipeline:115 | RTX: Stored 16 rows
+2026-07-22 09:30:31 | INFO     | data.pipeline:89 | DE: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:31 | INFO     | data.pipeline:115 | DE: Stored 731 rows
+2026-07-22 09:30:32 | INFO     | data.pipeline:115 | DE: Stored 16 rows
+2026-07-22 09:30:32 | INFO     | data.pipeline:89 | ETN: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:32 | INFO     | data.pipeline:115 | ETN: Stored 731 rows
+2026-07-22 09:30:32 | INFO     | data.pipeline:115 | ETN: Stored 16 rows
+2026-07-22 09:30:32 | INFO     | data.pipeline:89 | CVX: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:32 | INFO     | data.pipeline:115 | CVX: Stored 653 rows
+2026-07-22 09:30:32 | INFO     | data.pipeline:115 | CVX: Stored 16 rows
+2026-07-22 09:30:32 | INFO     | data.pipeline:89 | XOM: Backfilling 2016-07-24 -> 2023-03-06
+2026-07-22 09:30:32 | INFO     | data.pipeline:115 | XOM: Stored 653 rows
+2026-07-22 09:30:32 | INFO     | data.pipeline:115 | XOM: Stored 16 rows
+2026-07-22 09:30:32 | INFO     | data.pipeline:89 | SLB: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:32 | INFO     | data.pipeline:115 | SLB: Stored 731 rows
+2026-07-22 09:30:32 | INFO     | data.pipeline:115 | SLB: Stored 16 rows
+2026-07-22 09:30:32 | INFO     | data.pipeline:89 | COP: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:33 | INFO     | data.pipeline:115 | COP: Stored 731 rows
+2026-07-22 09:30:33 | INFO     | data.pipeline:115 | COP: Stored 16 rows
+2026-07-22 09:30:33 | INFO     | data.pipeline:89 | OXY: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:34 | INFO     | data.pipeline:115 | OXY: Stored 731 rows
+2026-07-22 09:30:34 | INFO     | data.pipeline:115 | OXY: Stored 16 rows
+2026-07-22 09:30:34 | INFO     | data.pipeline:89 | LIN: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:34 | INFO     | data.pipeline:115 | LIN: Stored 731 rows
+2026-07-22 09:30:35 | INFO     | data.pipeline:115 | LIN: Stored 16 rows
+2026-07-22 09:30:35 | INFO     | data.pipeline:89 | APD: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:35 | INFO     | data.pipeline:115 | APD: Stored 731 rows
+2026-07-22 09:30:36 | INFO     | data.pipeline:115 | APD: Stored 16 rows
+2026-07-22 09:30:36 | INFO     | data.pipeline:89 | FCX: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:36 | INFO     | data.pipeline:115 | FCX: Stored 731 rows
+2026-07-22 09:30:36 | INFO     | data.pipeline:115 | FCX: Stored 16 rows
+2026-07-22 09:30:36 | INFO     | data.pipeline:89 | NEM: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:36 | INFO     | data.pipeline:115 | NEM: Stored 731 rows
+2026-07-22 09:30:36 | INFO     | data.pipeline:115 | NEM: Stored 16 rows
+2026-07-22 09:30:36 | INFO     | data.pipeline:89 | AMT: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:37 | INFO     | data.pipeline:115 | AMT: Stored 731 rows
+2026-07-22 09:30:37 | INFO     | data.pipeline:115 | AMT: Stored 16 rows
+2026-07-22 09:30:37 | INFO     | data.pipeline:89 | PLD: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:37 | INFO     | data.pipeline:115 | PLD: Stored 731 rows
+2026-07-22 09:30:37 | INFO     | data.pipeline:115 | PLD: Stored 16 rows
+2026-07-22 09:30:37 | INFO     | data.pipeline:89 | EQIX: Backfilling 2016-07-24 -> 2023-06-27
+2026-07-22 09:30:37 | INFO     | data.pipeline:115 | EQIX: Stored 734 rows
+2026-07-22 09:30:37 | INFO     | data.pipeline:115 | EQIX: Stored 16 rows
+2026-07-22 09:30:37 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-07-24 -> 2018-11-01
+2026-07-22 09:30:37 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-22 09:30:37 | INFO     | data.pipeline:115 | SPY: Stored 13 rows
+2026-07-22 09:30:37 | INFO     | data.pipeline:89 | XLK: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:37 | INFO     | data.pipeline:115 | XLK: Stored 736 rows
+2026-07-22 09:30:37 | INFO     | data.pipeline:115 | XLK: Stored 16 rows
+2026-07-22 09:30:37 | INFO     | data.pipeline:89 | XLF: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:38 | INFO     | data.pipeline:115 | XLF: Stored 736 rows
+2026-07-22 09:30:38 | INFO     | data.pipeline:115 | XLF: Stored 16 rows
+2026-07-22 09:30:38 | INFO     | data.pipeline:89 | XLE: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:38 | INFO     | data.pipeline:115 | XLE: Stored 736 rows
+2026-07-22 09:30:38 | INFO     | data.pipeline:115 | XLE: Stored 16 rows
+2026-07-22 09:30:38 | INFO     | data.pipeline:89 | XLV: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:38 | INFO     | data.pipeline:115 | XLV: Stored 736 rows
+2026-07-22 09:30:39 | INFO     | data.pipeline:115 | XLV: Stored 16 rows
+2026-07-22 09:30:39 | INFO     | data.pipeline:89 | XLI: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:39 | INFO     | data.pipeline:115 | XLI: Stored 736 rows
+2026-07-22 09:30:39 | INFO     | data.pipeline:115 | XLI: Stored 16 rows
+2026-07-22 09:30:39 | INFO     | data.pipeline:89 | XLY: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:39 | INFO     | data.pipeline:115 | XLY: Stored 736 rows
+2026-07-22 09:30:39 | INFO     | data.pipeline:115 | XLY: Stored 16 rows
+2026-07-22 09:30:39 | INFO     | data.pipeline:89 | XLP: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:39 | INFO     | data.pipeline:115 | XLP: Stored 736 rows
+2026-07-22 09:30:39 | INFO     | data.pipeline:115 | XLP: Stored 16 rows
+2026-07-22 09:30:39 | INFO     | data.pipeline:89 | XLB: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:39 | INFO     | data.pipeline:115 | XLB: Stored 736 rows
+2026-07-22 09:30:40 | INFO     | data.pipeline:115 | XLB: Stored 16 rows
+2026-07-22 09:30:40 | INFO     | data.pipeline:89 | XLRE: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:40 | INFO     | data.pipeline:115 | XLRE: Stored 736 rows
+2026-07-22 09:30:40 | INFO     | data.pipeline:115 | XLRE: Stored 16 rows
+2026-07-22 09:30:40 | INFO     | data.pipeline:89 | XLC: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:40 | INFO     | data.pipeline:115 | XLC: Stored 736 rows
+2026-07-22 09:30:40 | INFO     | data.pipeline:115 | XLC: Stored 16 rows
+2026-07-22 09:30:40 | INFO     | data.pipeline:89 | XLU: Backfilling 2016-07-24 -> 2023-06-29
+2026-07-22 09:30:40 | INFO     | data.pipeline:115 | XLU: Stored 736 rows
+2026-07-22 09:30:40 | INFO     | data.pipeline:115 | XLU: Stored 16 rows
+2026-07-22 09:30:40 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-07-22 09:30:40 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-07-24 -> 2018-11-01
+2026-07-22 09:30:41 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-22 09:30:41 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-22 09:30:41 | INFO     | strategy.regime:40 | Market regime: TRENDING_UP | SPY $748.15 | SMA50 $744.64 | SMA200 $696.87 | RSI 52.5
+2026-07-22 09:30:41 | INFO     | strategy.scanner:108 | Momentum scan: 63 symbols | Regime: TRENDING_UP
+2026-07-22 09:31:14 | DEBUG    | utils.earnings:53 | GS: Earnings fetch failed (Failed to perform, curl: (28) Operation timed out after 30010 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.)
+2026-07-22 09:31:46 | DEBUG    | utils.earnings:53 | DE: Earnings fetch failed (Failed to perform, curl: (28) Operation timed out after 30013 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.)
+2026-07-22 09:31:46 | INFO     | strategy.scanner:47 | Scanning 63 symbols...
+2026-07-22 09:31:47 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-07-22 09:31:47 | INFO     | utils.broker:19 | Portfolio value : $103,410.03
+2026-07-22 09:31:47 | INFO     | utils.broker:20 | Cash            : $8,547.33
+2026-07-22 09:31:47 | INFO     | utils.broker:21 | Buying power    : $299,804.87
+2026-07-22 09:31:47 | INFO     | strategy.executor:51 | JNJ: Removing stale state — bracket order closed this position.
+2026-07-22 09:31:48 | INFO     | strategy.executor:260 | AAPL: Initialised missing state from broker position.
+2026-07-22 09:31:48 | INFO     | strategy.executor:260 | BAC: Initialised missing state from broker position.
+2026-07-24 09:30:04 | INFO     | utils.logger:13 | Logger initialized
+2026-07-24 09:30:18 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-07-24 09:30:18 | INFO     | utils.broker:19 | Portfolio value : $103,174.49
+2026-07-24 09:30:18 | INFO     | utils.broker:20 | Cash            : $19,025.96
+2026-07-24 09:30:18 | INFO     | utils.broker:21 | Buying power    : $311,719.71
+2026-07-24 09:30:19 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-07-24 09:30:19 | INFO     | data.pipeline:89 | AAPL: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:19 | INFO     | data.pipeline:48 | AAPL: No new bars available yet.
+2026-07-24 09:30:20 | INFO     | data.pipeline:115 | AAPL: Stored 2 rows
+2026-07-24 09:30:20 | INFO     | data.pipeline:89 | MSFT: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:20 | INFO     | data.pipeline:48 | MSFT: No new bars available yet.
+2026-07-24 09:30:20 | INFO     | data.pipeline:115 | MSFT: Stored 2 rows
+2026-07-24 09:30:20 | INFO     | data.pipeline:89 | GOOGL: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:20 | INFO     | data.pipeline:48 | GOOGL: No new bars available yet.
+2026-07-24 09:30:20 | INFO     | data.pipeline:115 | GOOGL: Stored 2 rows
+2026-07-24 09:30:20 | INFO     | data.pipeline:89 | AMZN: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:21 | INFO     | data.pipeline:48 | AMZN: No new bars available yet.
+2026-07-24 09:30:21 | INFO     | data.pipeline:115 | AMZN: Stored 2 rows
+2026-07-24 09:30:21 | INFO     | data.pipeline:89 | NVDA: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:21 | INFO     | data.pipeline:48 | NVDA: No new bars available yet.
+2026-07-24 09:30:21 | INFO     | data.pipeline:115 | NVDA: Stored 2 rows
+2026-07-24 09:30:21 | INFO     | data.pipeline:89 | META: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:21 | INFO     | data.pipeline:48 | META: No new bars available yet.
+2026-07-24 09:30:21 | INFO     | data.pipeline:115 | META: Stored 2 rows
+2026-07-24 09:30:21 | INFO     | data.pipeline:89 | AMD: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:21 | INFO     | data.pipeline:48 | AMD: No new bars available yet.
+2026-07-24 09:30:21 | INFO     | data.pipeline:115 | AMD: Stored 2 rows
+2026-07-24 09:30:21 | INFO     | data.pipeline:89 | AVGO: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:21 | INFO     | data.pipeline:48 | AVGO: No new bars available yet.
+2026-07-24 09:30:22 | INFO     | data.pipeline:115 | AVGO: Stored 2 rows
+2026-07-24 09:30:22 | INFO     | data.pipeline:89 | INTC: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:22 | INFO     | data.pipeline:48 | INTC: No new bars available yet.
+2026-07-24 09:30:22 | INFO     | data.pipeline:115 | INTC: Stored 2 rows
+2026-07-24 09:30:22 | INFO     | data.pipeline:89 | NOW: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:22 | INFO     | data.pipeline:48 | NOW: No new bars available yet.
+2026-07-24 09:30:22 | INFO     | data.pipeline:115 | NOW: Stored 2 rows
+2026-07-24 09:30:22 | INFO     | data.pipeline:89 | CRWD: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:22 | INFO     | data.pipeline:48 | CRWD: No new bars available yet.
+2026-07-24 09:30:23 | INFO     | data.pipeline:115 | CRWD: Stored 2 rows
+2026-07-24 09:30:23 | INFO     | data.pipeline:89 | CRM: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:23 | INFO     | data.pipeline:48 | CRM: No new bars available yet.
+2026-07-24 09:30:23 | INFO     | data.pipeline:115 | CRM: Stored 2 rows
+2026-07-24 09:30:23 | INFO     | data.pipeline:89 | ORCL: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:23 | INFO     | data.pipeline:48 | ORCL: No new bars available yet.
+2026-07-24 09:30:23 | INFO     | data.pipeline:115 | ORCL: Stored 2 rows
+2026-07-24 09:30:23 | INFO     | data.pipeline:89 | QCOM: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:24 | INFO     | data.pipeline:48 | QCOM: No new bars available yet.
+2026-07-24 09:30:24 | INFO     | data.pipeline:115 | QCOM: Stored 2 rows
+2026-07-24 09:30:24 | INFO     | data.pipeline:89 | AMAT: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:24 | INFO     | data.pipeline:48 | AMAT: No new bars available yet.
+2026-07-24 09:30:25 | INFO     | data.pipeline:115 | AMAT: Stored 2 rows
+2026-07-24 09:30:25 | INFO     | data.pipeline:89 | TSLA: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:25 | INFO     | data.pipeline:48 | TSLA: No new bars available yet.
+2026-07-24 09:30:25 | INFO     | data.pipeline:115 | TSLA: Stored 2 rows
+2026-07-24 09:30:25 | INFO     | data.pipeline:89 | MCD: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:25 | INFO     | data.pipeline:48 | MCD: No new bars available yet.
+2026-07-24 09:30:25 | INFO     | data.pipeline:115 | MCD: Stored 2 rows
+2026-07-24 09:30:25 | INFO     | data.pipeline:89 | KO: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:25 | INFO     | data.pipeline:48 | KO: No new bars available yet.
+2026-07-24 09:30:25 | INFO     | data.pipeline:115 | KO: Stored 2 rows
+2026-07-24 09:30:25 | INFO     | data.pipeline:89 | WMT: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:25 | INFO     | data.pipeline:48 | WMT: No new bars available yet.
+2026-07-24 09:30:25 | INFO     | data.pipeline:115 | WMT: Stored 2 rows
+2026-07-24 09:30:25 | INFO     | data.pipeline:89 | PG: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:26 | INFO     | data.pipeline:48 | PG: No new bars available yet.
+2026-07-24 09:30:26 | INFO     | data.pipeline:115 | PG: Stored 2 rows
+2026-07-24 09:30:26 | INFO     | data.pipeline:89 | COST: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:26 | INFO     | data.pipeline:48 | COST: No new bars available yet.
+2026-07-24 09:30:26 | INFO     | data.pipeline:115 | COST: Stored 2 rows
+2026-07-24 09:30:26 | INFO     | data.pipeline:89 | NKE: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:26 | INFO     | data.pipeline:48 | NKE: No new bars available yet.
+2026-07-24 09:30:26 | INFO     | data.pipeline:115 | NKE: Stored 2 rows
+2026-07-24 09:30:26 | INFO     | data.pipeline:89 | SBUX: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:26 | INFO     | data.pipeline:48 | SBUX: No new bars available yet.
+2026-07-24 09:30:27 | INFO     | data.pipeline:115 | SBUX: Stored 2 rows
+2026-07-24 09:30:27 | INFO     | data.pipeline:89 | TGT: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:27 | INFO     | data.pipeline:48 | TGT: No new bars available yet.
+2026-07-24 09:30:27 | INFO     | data.pipeline:115 | TGT: Stored 2 rows
+2026-07-24 09:30:27 | INFO     | data.pipeline:89 | LULU: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:27 | INFO     | data.pipeline:48 | LULU: No new bars available yet.
+2026-07-24 09:30:27 | INFO     | data.pipeline:115 | LULU: Stored 2 rows
+2026-07-24 09:30:27 | INFO     | data.pipeline:89 | JPM: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:27 | INFO     | data.pipeline:48 | JPM: No new bars available yet.
+2026-07-24 09:30:27 | INFO     | data.pipeline:115 | JPM: Stored 2 rows
+2026-07-24 09:30:27 | INFO     | data.pipeline:89 | BAC: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:27 | INFO     | data.pipeline:48 | BAC: No new bars available yet.
+2026-07-24 09:30:28 | INFO     | data.pipeline:115 | BAC: Stored 2 rows
+2026-07-24 09:30:28 | INFO     | data.pipeline:89 | GS: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:28 | INFO     | data.pipeline:48 | GS: No new bars available yet.
+2026-07-24 09:30:29 | INFO     | data.pipeline:115 | GS: Stored 2 rows
+2026-07-24 09:30:29 | INFO     | data.pipeline:89 | V: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:29 | INFO     | data.pipeline:48 | V: No new bars available yet.
+2026-07-24 09:30:29 | INFO     | data.pipeline:115 | V: Stored 2 rows
+2026-07-24 09:30:29 | INFO     | data.pipeline:89 | WFC: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:29 | INFO     | data.pipeline:48 | WFC: No new bars available yet.
+2026-07-24 09:30:29 | INFO     | data.pipeline:115 | WFC: Stored 2 rows
+2026-07-24 09:30:29 | INFO     | data.pipeline:89 | MS: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:29 | INFO     | data.pipeline:48 | MS: No new bars available yet.
+2026-07-24 09:30:29 | INFO     | data.pipeline:115 | MS: Stored 2 rows
+2026-07-24 09:30:29 | INFO     | data.pipeline:89 | AXP: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:30 | INFO     | data.pipeline:48 | AXP: No new bars available yet.
+2026-07-24 09:30:30 | INFO     | data.pipeline:115 | AXP: Stored 2 rows
+2026-07-24 09:30:30 | INFO     | data.pipeline:89 | C: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:30 | INFO     | data.pipeline:48 | C: No new bars available yet.
+2026-07-24 09:30:30 | INFO     | data.pipeline:115 | C: Stored 2 rows
+2026-07-24 09:30:30 | INFO     | data.pipeline:89 | BLK: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:30 | INFO     | data.pipeline:48 | BLK: No new bars available yet.
+2026-07-24 09:30:30 | INFO     | data.pipeline:115 | BLK: Stored 2 rows
+2026-07-24 09:30:30 | INFO     | data.pipeline:89 | CME: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:30 | INFO     | data.pipeline:48 | CME: No new bars available yet.
+2026-07-24 09:30:31 | INFO     | data.pipeline:115 | CME: Stored 2 rows
+2026-07-24 09:30:31 | INFO     | data.pipeline:89 | JNJ: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:31 | INFO     | data.pipeline:48 | JNJ: No new bars available yet.
+2026-07-24 09:30:31 | INFO     | data.pipeline:115 | JNJ: Stored 2 rows
+2026-07-24 09:30:31 | INFO     | data.pipeline:89 | PFE: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:31 | INFO     | data.pipeline:48 | PFE: No new bars available yet.
+2026-07-24 09:30:31 | INFO     | data.pipeline:115 | PFE: Stored 2 rows
+2026-07-24 09:30:31 | INFO     | data.pipeline:89 | UNH: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:31 | INFO     | data.pipeline:48 | UNH: No new bars available yet.
+2026-07-24 09:30:31 | INFO     | data.pipeline:115 | UNH: Stored 2 rows
+2026-07-24 09:30:31 | INFO     | data.pipeline:89 | MRK: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:32 | INFO     | data.pipeline:48 | MRK: No new bars available yet.
+2026-07-24 09:30:32 | INFO     | data.pipeline:115 | MRK: Stored 2 rows
+2026-07-24 09:30:32 | INFO     | data.pipeline:89 | ABBV: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:32 | INFO     | data.pipeline:48 | ABBV: No new bars available yet.
+2026-07-24 09:30:32 | INFO     | data.pipeline:115 | ABBV: Stored 2 rows
+2026-07-24 09:30:32 | INFO     | data.pipeline:89 | TMO: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:32 | INFO     | data.pipeline:48 | TMO: No new bars available yet.
+2026-07-24 09:30:32 | INFO     | data.pipeline:115 | TMO: Stored 2 rows
+2026-07-24 09:30:32 | INFO     | data.pipeline:89 | ISRG: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:32 | INFO     | data.pipeline:48 | ISRG: No new bars available yet.
+2026-07-24 09:30:33 | INFO     | data.pipeline:115 | ISRG: Stored 2 rows
+2026-07-24 09:30:33 | INFO     | data.pipeline:89 | DHR: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:33 | INFO     | data.pipeline:48 | DHR: No new bars available yet.
+2026-07-24 09:30:33 | INFO     | data.pipeline:115 | DHR: Stored 2 rows
+2026-07-24 09:30:33 | INFO     | data.pipeline:89 | CAT: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:33 | INFO     | data.pipeline:48 | CAT: No new bars available yet.
+2026-07-24 09:30:33 | INFO     | data.pipeline:115 | CAT: Stored 2 rows
+2026-07-24 09:30:33 | INFO     | data.pipeline:89 | BA: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:33 | INFO     | data.pipeline:48 | BA: No new bars available yet.
+2026-07-24 09:30:33 | INFO     | data.pipeline:115 | BA: Stored 2 rows
+2026-07-24 09:30:33 | INFO     | data.pipeline:89 | HON: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:33 | INFO     | data.pipeline:48 | HON: No new bars available yet.
+2026-07-24 09:30:33 | INFO     | data.pipeline:115 | HON: Stored 2 rows
+2026-07-24 09:30:33 | INFO     | data.pipeline:89 | GE: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:34 | INFO     | data.pipeline:48 | GE: No new bars available yet.
+2026-07-24 09:30:34 | INFO     | data.pipeline:115 | GE: Stored 2 rows
+2026-07-24 09:30:34 | INFO     | data.pipeline:89 | LMT: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:34 | INFO     | data.pipeline:48 | LMT: No new bars available yet.
+2026-07-24 09:30:34 | INFO     | data.pipeline:115 | LMT: Stored 2 rows
+2026-07-24 09:30:34 | INFO     | data.pipeline:89 | RTX: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:34 | INFO     | data.pipeline:48 | RTX: No new bars available yet.
+2026-07-24 09:30:34 | INFO     | data.pipeline:115 | RTX: Stored 2 rows
+2026-07-24 09:30:34 | INFO     | data.pipeline:89 | DE: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:34 | INFO     | data.pipeline:48 | DE: No new bars available yet.
+2026-07-24 09:30:34 | INFO     | data.pipeline:115 | DE: Stored 2 rows
+2026-07-24 09:30:34 | INFO     | data.pipeline:89 | ETN: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:35 | INFO     | data.pipeline:48 | ETN: No new bars available yet.
+2026-07-24 09:30:35 | INFO     | data.pipeline:115 | ETN: Stored 2 rows
+2026-07-24 09:30:35 | INFO     | data.pipeline:89 | CVX: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:35 | INFO     | data.pipeline:48 | CVX: No new bars available yet.
+2026-07-24 09:30:35 | INFO     | data.pipeline:115 | CVX: Stored 2 rows
+2026-07-24 09:30:35 | INFO     | data.pipeline:89 | XOM: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:35 | INFO     | data.pipeline:48 | XOM: No new bars available yet.
+2026-07-24 09:30:35 | INFO     | data.pipeline:115 | XOM: Stored 2 rows
+2026-07-24 09:30:35 | INFO     | data.pipeline:89 | SLB: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:35 | INFO     | data.pipeline:48 | SLB: No new bars available yet.
+2026-07-24 09:30:36 | INFO     | data.pipeline:115 | SLB: Stored 2 rows
+2026-07-24 09:30:36 | INFO     | data.pipeline:89 | COP: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:36 | INFO     | data.pipeline:48 | COP: No new bars available yet.
+2026-07-24 09:30:36 | INFO     | data.pipeline:115 | COP: Stored 2 rows
+2026-07-24 09:30:36 | INFO     | data.pipeline:89 | OXY: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:36 | INFO     | data.pipeline:48 | OXY: No new bars available yet.
+2026-07-24 09:30:36 | INFO     | data.pipeline:115 | OXY: Stored 2 rows
+2026-07-24 09:30:36 | INFO     | data.pipeline:89 | LIN: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:36 | INFO     | data.pipeline:48 | LIN: No new bars available yet.
+2026-07-24 09:30:36 | INFO     | data.pipeline:115 | LIN: Stored 2 rows
+2026-07-24 09:30:37 | INFO     | data.pipeline:89 | APD: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:37 | INFO     | data.pipeline:48 | APD: No new bars available yet.
+2026-07-24 09:30:37 | INFO     | data.pipeline:115 | APD: Stored 2 rows
+2026-07-24 09:30:37 | INFO     | data.pipeline:89 | FCX: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:37 | INFO     | data.pipeline:48 | FCX: No new bars available yet.
+2026-07-24 09:30:37 | INFO     | data.pipeline:115 | FCX: Stored 2 rows
+2026-07-24 09:30:37 | INFO     | data.pipeline:89 | NEM: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:37 | INFO     | data.pipeline:48 | NEM: No new bars available yet.
+2026-07-24 09:30:37 | INFO     | data.pipeline:115 | NEM: Stored 2 rows
+2026-07-24 09:30:37 | INFO     | data.pipeline:89 | AMT: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:37 | INFO     | data.pipeline:48 | AMT: No new bars available yet.
+2026-07-24 09:30:38 | INFO     | data.pipeline:115 | AMT: Stored 2 rows
+2026-07-24 09:30:38 | INFO     | data.pipeline:89 | PLD: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:38 | INFO     | data.pipeline:48 | PLD: No new bars available yet.
+2026-07-24 09:30:38 | INFO     | data.pipeline:115 | PLD: Stored 2 rows
+2026-07-24 09:30:38 | INFO     | data.pipeline:89 | EQIX: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:38 | INFO     | data.pipeline:48 | EQIX: No new bars available yet.
+2026-07-24 09:30:38 | INFO     | data.pipeline:115 | EQIX: Stored 2 rows
+2026-07-24 09:30:38 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-07-26 -> 2018-11-01
+2026-07-24 09:30:38 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-24 09:30:39 | INFO     | data.pipeline:115 | SPY: Stored 2 rows
+2026-07-24 09:30:39 | INFO     | data.pipeline:89 | XLK: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:39 | INFO     | data.pipeline:48 | XLK: No new bars available yet.
+2026-07-24 09:30:39 | INFO     | data.pipeline:115 | XLK: Stored 2 rows
+2026-07-24 09:30:39 | INFO     | data.pipeline:89 | XLF: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:39 | INFO     | data.pipeline:48 | XLF: No new bars available yet.
+2026-07-24 09:30:39 | INFO     | data.pipeline:115 | XLF: Stored 2 rows
+2026-07-24 09:30:39 | INFO     | data.pipeline:89 | XLE: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:39 | INFO     | data.pipeline:48 | XLE: No new bars available yet.
+2026-07-24 09:30:39 | INFO     | data.pipeline:115 | XLE: Stored 2 rows
+2026-07-24 09:30:39 | INFO     | data.pipeline:89 | XLV: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:40 | INFO     | data.pipeline:48 | XLV: No new bars available yet.
+2026-07-24 09:30:40 | INFO     | data.pipeline:115 | XLV: Stored 2 rows
+2026-07-24 09:30:40 | INFO     | data.pipeline:89 | XLI: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:40 | INFO     | data.pipeline:48 | XLI: No new bars available yet.
+2026-07-24 09:30:40 | INFO     | data.pipeline:115 | XLI: Stored 2 rows
+2026-07-24 09:30:40 | INFO     | data.pipeline:89 | XLY: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:40 | INFO     | data.pipeline:48 | XLY: No new bars available yet.
+2026-07-24 09:30:40 | INFO     | data.pipeline:115 | XLY: Stored 2 rows
+2026-07-24 09:30:40 | INFO     | data.pipeline:89 | XLP: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:40 | INFO     | data.pipeline:48 | XLP: No new bars available yet.
+2026-07-24 09:30:40 | INFO     | data.pipeline:115 | XLP: Stored 2 rows
+2026-07-24 09:30:40 | INFO     | data.pipeline:89 | XLB: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:40 | INFO     | data.pipeline:48 | XLB: No new bars available yet.
+2026-07-24 09:30:41 | INFO     | data.pipeline:115 | XLB: Stored 2 rows
+2026-07-24 09:30:41 | INFO     | data.pipeline:89 | XLRE: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:41 | INFO     | data.pipeline:48 | XLRE: No new bars available yet.
+2026-07-24 09:30:41 | INFO     | data.pipeline:115 | XLRE: Stored 2 rows
+2026-07-24 09:30:41 | INFO     | data.pipeline:89 | XLC: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:41 | INFO     | data.pipeline:48 | XLC: No new bars available yet.
+2026-07-24 09:30:41 | INFO     | data.pipeline:115 | XLC: Stored 2 rows
+2026-07-24 09:30:41 | INFO     | data.pipeline:89 | XLU: Backfilling 2016-07-26 -> 2020-07-27
+2026-07-24 09:30:41 | INFO     | data.pipeline:48 | XLU: No new bars available yet.
+2026-07-24 09:30:41 | INFO     | data.pipeline:115 | XLU: Stored 2 rows
+2026-07-24 09:30:41 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-07-24 09:30:41 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-07-26 -> 2018-11-01
+2026-07-24 09:30:42 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-24 09:30:42 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-24 09:30:42 | INFO     | strategy.regime:40 | Market regime: RANGING | SPY $738.06 | SMA50 $744.82 | SMA200 $697.63 | RSI 44.5
+2026-07-24 09:30:42 | INFO     | strategy.scanner:108 | Momentum scan: 63 symbols | Regime: RANGING
+2026-07-24 09:30:49 | INFO     | strategy.scanner:47 | Scanning 63 symbols...
+2026-07-24 09:30:50 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-07-24 09:30:50 | INFO     | utils.broker:19 | Portfolio value : $103,249.21
+2026-07-24 09:30:50 | INFO     | utils.broker:20 | Cash            : $19,025.96
+2026-07-24 09:30:50 | INFO     | utils.broker:21 | Buying power    : $311,928.94
+2026-07-24 09:30:50 | INFO     | strategy.executor:51 | KO: Removing stale state — bracket order closed this position.
+2026-07-24 09:30:51 | INFO     | strategy.executor:260 | XLI: Initialised missing state from broker position.
+2026-07-24 09:30:51 | INFO     | strategy.executor:260 | XLK: Initialised missing state from broker position.
+2026-07-24 09:30:51 | INFO     | strategy.executor:151 | Candidate: BUY GOOGL @ $317.73 | Score: 0.7348 | ATR: 11.9537 | mean_reversion
+2026-07-24 09:30:51 | INFO     | strategy.executor:156 | GOOGL: Using live price $319.79 (last close was $317.73)
+2026-07-24 09:30:51 | INFO     | strategy.sizer:41 | Position size: 32 shares @ $319.79 | Stop: ATR-based (2.0x ATR=$11.95) | Risk: $765.04 | Value: $10233.28
+2026-07-24 09:30:51 | INFO     | utils.broker:88 | Placing bracket BUY: 32 shares of GOOGL | Stop: $295.88 | Target: $351.77
+2026-07-24 09:30:51 | INFO     | utils.broker:102 | Bracket order placed: d1a93ce5-e06e-4124-9a69-b4ee9774098b | GOOGL | buy 32
+2026-07-24 09:30:51 | INFO     | strategy.executor:198 | State saved for GOOGL: entry=$319.79 stop=$295.88 target=$351.77 [mean_reversion]
+2026-07-28 10:24:23 | INFO     | utils.logger:13 | Logger initialized
+2026-07-28 10:24:31 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-07-28 10:24:31 | INFO     | utils.broker:19 | Portfolio value : $103,791.61
+2026-07-28 10:24:31 | INFO     | utils.broker:20 | Cash            : $-1,411.07
+2026-07-28 10:24:31 | INFO     | utils.broker:21 | Buying power    : $288,923.21
+2026-07-28 10:24:32 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-07-28 10:24:32 | INFO     | data.pipeline:89 | AAPL: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:32 | INFO     | data.pipeline:48 | AAPL: No new bars available yet.
+2026-07-28 10:24:32 | INFO     | data.pipeline:115 | AAPL: Stored 3 rows
+2026-07-28 10:24:32 | INFO     | data.pipeline:89 | MSFT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:32 | INFO     | data.pipeline:48 | MSFT: No new bars available yet.
+2026-07-28 10:24:32 | INFO     | data.pipeline:115 | MSFT: Stored 3 rows
+2026-07-28 10:24:32 | INFO     | data.pipeline:89 | GOOGL: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:32 | INFO     | data.pipeline:48 | GOOGL: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | GOOGL: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | AMZN: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:33 | INFO     | data.pipeline:48 | AMZN: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | AMZN: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | NVDA: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:33 | INFO     | data.pipeline:48 | NVDA: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | NVDA: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | META: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:33 | INFO     | data.pipeline:48 | META: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | META: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | AMD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:33 | INFO     | data.pipeline:48 | AMD: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | AMD: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | AVGO: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:33 | INFO     | data.pipeline:48 | AVGO: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | AVGO: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | INTC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:33 | INFO     | data.pipeline:48 | INTC: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | INTC: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | NOW: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:33 | INFO     | data.pipeline:48 | NOW: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | NOW: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | CRWD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:33 | INFO     | data.pipeline:48 | CRWD: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | CRWD: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | CRM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:33 | INFO     | data.pipeline:48 | CRM: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | CRM: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | ORCL: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:33 | INFO     | data.pipeline:48 | ORCL: No new bars available yet.
+2026-07-28 10:24:33 | INFO     | data.pipeline:115 | ORCL: Stored 3 rows
+2026-07-28 10:24:33 | INFO     | data.pipeline:89 | QCOM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:34 | INFO     | data.pipeline:48 | QCOM: No new bars available yet.
+2026-07-28 10:24:34 | INFO     | data.pipeline:115 | QCOM: Stored 3 rows
+2026-07-28 10:24:34 | INFO     | data.pipeline:89 | AMAT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:34 | INFO     | data.pipeline:48 | AMAT: No new bars available yet.
+2026-07-28 10:24:34 | INFO     | data.pipeline:115 | AMAT: Stored 3 rows
+2026-07-28 10:24:34 | INFO     | data.pipeline:89 | TSLA: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:34 | INFO     | data.pipeline:48 | TSLA: No new bars available yet.
+2026-07-28 10:24:34 | INFO     | data.pipeline:115 | TSLA: Stored 3 rows
+2026-07-28 10:24:34 | INFO     | data.pipeline:89 | MCD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:34 | INFO     | data.pipeline:48 | MCD: No new bars available yet.
+2026-07-28 10:24:34 | INFO     | data.pipeline:115 | MCD: Stored 3 rows
+2026-07-28 10:24:34 | INFO     | data.pipeline:89 | KO: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:34 | INFO     | data.pipeline:48 | KO: No new bars available yet.
+2026-07-28 10:24:34 | INFO     | data.pipeline:115 | KO: Stored 3 rows
+2026-07-28 10:24:34 | INFO     | data.pipeline:89 | WMT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:34 | INFO     | data.pipeline:48 | WMT: No new bars available yet.
+2026-07-28 10:24:34 | INFO     | data.pipeline:115 | WMT: Stored 3 rows
+2026-07-28 10:24:34 | INFO     | data.pipeline:89 | PG: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:34 | INFO     | data.pipeline:48 | PG: No new bars available yet.
+2026-07-28 10:24:34 | INFO     | data.pipeline:115 | PG: Stored 3 rows
+2026-07-28 10:24:34 | INFO     | data.pipeline:89 | COST: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:34 | INFO     | data.pipeline:48 | COST: No new bars available yet.
+2026-07-28 10:24:34 | INFO     | data.pipeline:115 | COST: Stored 3 rows
+2026-07-28 10:24:34 | INFO     | data.pipeline:89 | NKE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:34 | INFO     | data.pipeline:48 | NKE: No new bars available yet.
+2026-07-28 10:24:34 | INFO     | data.pipeline:115 | NKE: Stored 3 rows
+2026-07-28 10:24:34 | INFO     | data.pipeline:89 | SBUX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:35 | INFO     | data.pipeline:48 | SBUX: No new bars available yet.
+2026-07-28 10:24:35 | INFO     | data.pipeline:115 | SBUX: Stored 3 rows
+2026-07-28 10:24:35 | INFO     | data.pipeline:89 | TGT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:35 | INFO     | data.pipeline:48 | TGT: No new bars available yet.
+2026-07-28 10:24:35 | INFO     | data.pipeline:115 | TGT: Stored 3 rows
+2026-07-28 10:24:35 | INFO     | data.pipeline:89 | LULU: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:35 | INFO     | data.pipeline:48 | LULU: No new bars available yet.
+2026-07-28 10:24:35 | INFO     | data.pipeline:115 | LULU: Stored 3 rows
+2026-07-28 10:24:35 | INFO     | data.pipeline:89 | JPM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:35 | INFO     | data.pipeline:48 | JPM: No new bars available yet.
+2026-07-28 10:24:35 | INFO     | data.pipeline:115 | JPM: Stored 3 rows
+2026-07-28 10:24:35 | INFO     | data.pipeline:89 | BAC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:35 | INFO     | data.pipeline:48 | BAC: No new bars available yet.
+2026-07-28 10:24:35 | INFO     | data.pipeline:115 | BAC: Stored 3 rows
+2026-07-28 10:24:35 | INFO     | data.pipeline:89 | GS: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:35 | INFO     | data.pipeline:48 | GS: No new bars available yet.
+2026-07-28 10:24:35 | INFO     | data.pipeline:115 | GS: Stored 3 rows
+2026-07-28 10:24:35 | INFO     | data.pipeline:89 | V: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:35 | INFO     | data.pipeline:48 | V: No new bars available yet.
+2026-07-28 10:24:35 | INFO     | data.pipeline:115 | V: Stored 3 rows
+2026-07-28 10:24:35 | INFO     | data.pipeline:89 | WFC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:35 | INFO     | data.pipeline:48 | WFC: No new bars available yet.
+2026-07-28 10:24:35 | INFO     | data.pipeline:115 | WFC: Stored 3 rows
+2026-07-28 10:24:35 | INFO     | data.pipeline:89 | MS: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:36 | INFO     | data.pipeline:48 | MS: No new bars available yet.
+2026-07-28 10:24:36 | INFO     | data.pipeline:115 | MS: Stored 3 rows
+2026-07-28 10:24:36 | INFO     | data.pipeline:89 | AXP: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:36 | INFO     | data.pipeline:48 | AXP: No new bars available yet.
+2026-07-28 10:24:36 | INFO     | data.pipeline:115 | AXP: Stored 3 rows
+2026-07-28 10:24:36 | INFO     | data.pipeline:89 | C: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:36 | INFO     | data.pipeline:48 | C: No new bars available yet.
+2026-07-28 10:24:36 | INFO     | data.pipeline:115 | C: Stored 3 rows
+2026-07-28 10:24:36 | INFO     | data.pipeline:89 | BLK: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:36 | INFO     | data.pipeline:48 | BLK: No new bars available yet.
+2026-07-28 10:24:36 | INFO     | data.pipeline:115 | BLK: Stored 3 rows
+2026-07-28 10:24:37 | INFO     | data.pipeline:89 | CME: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:37 | INFO     | data.pipeline:48 | CME: No new bars available yet.
+2026-07-28 10:24:37 | INFO     | data.pipeline:115 | CME: Stored 3 rows
+2026-07-28 10:24:37 | INFO     | data.pipeline:89 | JNJ: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:37 | INFO     | data.pipeline:48 | JNJ: No new bars available yet.
+2026-07-28 10:24:37 | INFO     | data.pipeline:115 | JNJ: Stored 3 rows
+2026-07-28 10:24:37 | INFO     | data.pipeline:89 | PFE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:37 | INFO     | data.pipeline:48 | PFE: No new bars available yet.
+2026-07-28 10:24:37 | INFO     | data.pipeline:115 | PFE: Stored 3 rows
+2026-07-28 10:24:37 | INFO     | data.pipeline:89 | UNH: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:37 | INFO     | data.pipeline:48 | UNH: No new bars available yet.
+2026-07-28 10:24:37 | INFO     | data.pipeline:115 | UNH: Stored 3 rows
+2026-07-28 10:24:37 | INFO     | data.pipeline:89 | MRK: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:37 | INFO     | data.pipeline:48 | MRK: No new bars available yet.
+2026-07-28 10:24:37 | INFO     | data.pipeline:115 | MRK: Stored 3 rows
+2026-07-28 10:24:37 | INFO     | data.pipeline:89 | ABBV: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:37 | INFO     | data.pipeline:48 | ABBV: No new bars available yet.
+2026-07-28 10:24:37 | INFO     | data.pipeline:115 | ABBV: Stored 3 rows
+2026-07-28 10:24:37 | INFO     | data.pipeline:89 | TMO: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:37 | INFO     | data.pipeline:48 | TMO: No new bars available yet.
+2026-07-28 10:24:37 | INFO     | data.pipeline:115 | TMO: Stored 3 rows
+2026-07-28 10:24:37 | INFO     | data.pipeline:89 | ISRG: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:37 | INFO     | data.pipeline:48 | ISRG: No new bars available yet.
+2026-07-28 10:24:37 | INFO     | data.pipeline:115 | ISRG: Stored 3 rows
+2026-07-28 10:24:37 | INFO     | data.pipeline:89 | DHR: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:37 | INFO     | data.pipeline:48 | DHR: No new bars available yet.
+2026-07-28 10:24:37 | INFO     | data.pipeline:115 | DHR: Stored 3 rows
+2026-07-28 10:24:37 | INFO     | data.pipeline:89 | CAT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:37 | INFO     | data.pipeline:48 | CAT: No new bars available yet.
+2026-07-28 10:24:38 | INFO     | data.pipeline:115 | CAT: Stored 3 rows
+2026-07-28 10:24:38 | INFO     | data.pipeline:89 | BA: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:38 | INFO     | data.pipeline:48 | BA: No new bars available yet.
+2026-07-28 10:24:38 | INFO     | data.pipeline:115 | BA: Stored 3 rows
+2026-07-28 10:24:38 | INFO     | data.pipeline:89 | HON: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:38 | INFO     | data.pipeline:48 | HON: No new bars available yet.
+2026-07-28 10:24:38 | INFO     | data.pipeline:115 | HON: Stored 3 rows
+2026-07-28 10:24:38 | INFO     | data.pipeline:89 | GE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:38 | INFO     | data.pipeline:48 | GE: No new bars available yet.
+2026-07-28 10:24:38 | INFO     | data.pipeline:115 | GE: Stored 3 rows
+2026-07-28 10:24:38 | INFO     | data.pipeline:89 | LMT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:38 | INFO     | data.pipeline:48 | LMT: No new bars available yet.
+2026-07-28 10:24:38 | INFO     | data.pipeline:115 | LMT: Stored 3 rows
+2026-07-28 10:24:38 | INFO     | data.pipeline:89 | RTX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:38 | INFO     | data.pipeline:48 | RTX: No new bars available yet.
+2026-07-28 10:24:38 | INFO     | data.pipeline:115 | RTX: Stored 3 rows
+2026-07-28 10:24:38 | INFO     | data.pipeline:89 | DE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:38 | INFO     | data.pipeline:48 | DE: No new bars available yet.
+2026-07-28 10:24:38 | INFO     | data.pipeline:115 | DE: Stored 3 rows
+2026-07-28 10:24:38 | INFO     | data.pipeline:89 | ETN: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:38 | INFO     | data.pipeline:48 | ETN: No new bars available yet.
+2026-07-28 10:24:38 | INFO     | data.pipeline:115 | ETN: Stored 3 rows
+2026-07-28 10:24:38 | INFO     | data.pipeline:89 | CVX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:38 | INFO     | data.pipeline:48 | CVX: No new bars available yet.
+2026-07-28 10:24:38 | INFO     | data.pipeline:115 | CVX: Stored 3 rows
+2026-07-28 10:24:38 | INFO     | data.pipeline:89 | XOM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:38 | INFO     | data.pipeline:48 | XOM: No new bars available yet.
+2026-07-28 10:24:38 | INFO     | data.pipeline:115 | XOM: Stored 3 rows
+2026-07-28 10:24:38 | INFO     | data.pipeline:89 | SLB: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:38 | INFO     | data.pipeline:48 | SLB: No new bars available yet.
+2026-07-28 10:24:39 | INFO     | data.pipeline:115 | SLB: Stored 3 rows
+2026-07-28 10:24:39 | INFO     | data.pipeline:89 | COP: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:39 | INFO     | data.pipeline:48 | COP: No new bars available yet.
+2026-07-28 10:24:39 | INFO     | data.pipeline:115 | COP: Stored 3 rows
+2026-07-28 10:24:39 | INFO     | data.pipeline:89 | OXY: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:39 | INFO     | data.pipeline:48 | OXY: No new bars available yet.
+2026-07-28 10:24:39 | INFO     | data.pipeline:115 | OXY: Stored 3 rows
+2026-07-28 10:24:39 | INFO     | data.pipeline:89 | LIN: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:39 | INFO     | data.pipeline:48 | LIN: No new bars available yet.
+2026-07-28 10:24:39 | INFO     | data.pipeline:115 | LIN: Stored 3 rows
+2026-07-28 10:24:39 | INFO     | data.pipeline:89 | APD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:39 | INFO     | data.pipeline:48 | APD: No new bars available yet.
+2026-07-28 10:24:39 | INFO     | data.pipeline:115 | APD: Stored 3 rows
+2026-07-28 10:24:39 | INFO     | data.pipeline:89 | FCX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:39 | INFO     | data.pipeline:48 | FCX: No new bars available yet.
+2026-07-28 10:24:39 | INFO     | data.pipeline:115 | FCX: Stored 3 rows
+2026-07-28 10:24:39 | INFO     | data.pipeline:89 | NEM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:39 | INFO     | data.pipeline:48 | NEM: No new bars available yet.
+2026-07-28 10:24:39 | INFO     | data.pipeline:115 | NEM: Stored 3 rows
+2026-07-28 10:24:39 | INFO     | data.pipeline:89 | AMT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:39 | INFO     | data.pipeline:48 | AMT: No new bars available yet.
+2026-07-28 10:24:39 | INFO     | data.pipeline:115 | AMT: Stored 3 rows
+2026-07-28 10:24:39 | INFO     | data.pipeline:89 | PLD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:39 | INFO     | data.pipeline:48 | PLD: No new bars available yet.
+2026-07-28 10:24:39 | INFO     | data.pipeline:115 | PLD: Stored 3 rows
+2026-07-28 10:24:39 | INFO     | data.pipeline:89 | EQIX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | EQIX: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | EQIX: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-07-30 -> 2018-11-01
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | SPY: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLK: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLK: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLK: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLF: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLF: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLF: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLE: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLE: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLV: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLV: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLV: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLI: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLI: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLI: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLY: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLY: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLY: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLP: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLP: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLP: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLB: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLB: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLB: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLRE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLRE: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLRE: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLC: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLC: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | XLU: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 10:24:40 | INFO     | data.pipeline:48 | XLU: No new bars available yet.
+2026-07-28 10:24:40 | INFO     | data.pipeline:115 | XLU: Stored 3 rows
+2026-07-28 10:24:40 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-07-28 10:24:40 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-07-30 -> 2018-11-01
+2026-07-28 10:24:41 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-28 10:24:41 | INFO     | data.pipeline:97 | SPY: Already up to date — skipping download.
+2026-07-28 10:24:41 | INFO     | strategy.regime:40 | Market regime: RANGING | SPY $737.58 | SMA50 $744.55 | SMA200 $698.66 | RSI 44.1
+2026-07-28 10:24:41 | INFO     | strategy.scanner:108 | Momentum scan: 63 symbols | Regime: RANGING
+2026-07-28 10:24:48 | INFO     | strategy.scanner:47 | Scanning 63 symbols...
+2026-07-28 10:24:48 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-07-28 10:24:48 | INFO     | utils.broker:19 | Portfolio value : $103,790.29
+2026-07-28 10:24:48 | INFO     | utils.broker:20 | Cash            : $-1,411.07
+2026-07-28 10:24:48 | INFO     | utils.broker:21 | Buying power    : $288,919.51
+2026-07-28 10:24:49 | WARNING  | strategy.executor:292 | XLK: Soft stop hit — price $168.20 < stop $174.06
+2026-07-28 10:24:49 | INFO     | utils.broker:56 | Placing SELL order: 85 shares of XLK | soft stop $174.06
+2026-07-28 10:24:49 | INFO     | utils.broker:64 | Order placed: 8dcdf547-5562-45fa-bbcd-b65b01666745 | XLK | sell 85
+2026-07-28 10:24:49 | WARNING  | strategy.executor:104 | Cash $-1,411.07 is below the minimum buffer $5,000 — halting new entries to avoid margin.
+2026-07-28 12:00:51 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-07-28 12:00:51 | INFO     | utils.broker:19 | Portfolio value : $104,455.80
+2026-07-28 12:00:51 | INFO     | utils.broker:20 | Cash            : $12,888.68
+2026-07-28 12:00:51 | INFO     | utils.broker:21 | Buying power    : $307,942.64
+2026-07-28 12:00:51 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-07-28 12:00:51 | INFO     | data.pipeline:89 | AAPL: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:52 | INFO     | data.pipeline:48 | AAPL: No new bars available yet.
+2026-07-28 12:00:52 | INFO     | data.pipeline:97 | AAPL: Already up to date — skipping download.
+2026-07-28 12:00:52 | INFO     | data.pipeline:89 | MSFT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:52 | INFO     | data.pipeline:48 | MSFT: No new bars available yet.
+2026-07-28 12:00:52 | INFO     | data.pipeline:97 | MSFT: Already up to date — skipping download.
+2026-07-28 12:00:52 | INFO     | data.pipeline:89 | GOOGL: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:53 | INFO     | data.pipeline:48 | GOOGL: No new bars available yet.
+2026-07-28 12:00:53 | INFO     | data.pipeline:97 | GOOGL: Already up to date — skipping download.
+2026-07-28 12:00:53 | INFO     | data.pipeline:89 | AMZN: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:53 | INFO     | data.pipeline:48 | AMZN: No new bars available yet.
+2026-07-28 12:00:53 | INFO     | data.pipeline:97 | AMZN: Already up to date — skipping download.
+2026-07-28 12:00:53 | INFO     | data.pipeline:89 | NVDA: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:53 | INFO     | data.pipeline:48 | NVDA: No new bars available yet.
+2026-07-28 12:00:53 | INFO     | data.pipeline:97 | NVDA: Already up to date — skipping download.
+2026-07-28 12:00:53 | INFO     | data.pipeline:89 | META: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:53 | INFO     | data.pipeline:48 | META: No new bars available yet.
+2026-07-28 12:00:53 | INFO     | data.pipeline:97 | META: Already up to date — skipping download.
+2026-07-28 12:00:53 | INFO     | data.pipeline:89 | AMD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:54 | INFO     | data.pipeline:48 | AMD: No new bars available yet.
+2026-07-28 12:00:54 | INFO     | data.pipeline:97 | AMD: Already up to date — skipping download.
+2026-07-28 12:00:54 | INFO     | data.pipeline:89 | AVGO: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:54 | INFO     | data.pipeline:48 | AVGO: No new bars available yet.
+2026-07-28 12:00:54 | INFO     | data.pipeline:97 | AVGO: Already up to date — skipping download.
+2026-07-28 12:00:54 | INFO     | data.pipeline:89 | INTC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:54 | INFO     | data.pipeline:48 | INTC: No new bars available yet.
+2026-07-28 12:00:54 | INFO     | data.pipeline:97 | INTC: Already up to date — skipping download.
+2026-07-28 12:00:54 | INFO     | data.pipeline:89 | NOW: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:54 | INFO     | data.pipeline:48 | NOW: No new bars available yet.
+2026-07-28 12:00:54 | INFO     | data.pipeline:97 | NOW: Already up to date — skipping download.
+2026-07-28 12:00:54 | INFO     | data.pipeline:89 | CRWD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:54 | INFO     | data.pipeline:48 | CRWD: No new bars available yet.
+2026-07-28 12:00:54 | INFO     | data.pipeline:97 | CRWD: Already up to date — skipping download.
+2026-07-28 12:00:54 | INFO     | data.pipeline:89 | CRM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:54 | INFO     | data.pipeline:48 | CRM: No new bars available yet.
+2026-07-28 12:00:54 | INFO     | data.pipeline:97 | CRM: Already up to date — skipping download.
+2026-07-28 12:00:54 | INFO     | data.pipeline:89 | ORCL: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:54 | INFO     | data.pipeline:48 | ORCL: No new bars available yet.
+2026-07-28 12:00:54 | INFO     | data.pipeline:97 | ORCL: Already up to date — skipping download.
+2026-07-28 12:00:54 | INFO     | data.pipeline:89 | QCOM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:55 | INFO     | data.pipeline:48 | QCOM: No new bars available yet.
+2026-07-28 12:00:55 | INFO     | data.pipeline:97 | QCOM: Already up to date — skipping download.
+2026-07-28 12:00:55 | INFO     | data.pipeline:89 | AMAT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:55 | INFO     | data.pipeline:48 | AMAT: No new bars available yet.
+2026-07-28 12:00:55 | INFO     | data.pipeline:97 | AMAT: Already up to date — skipping download.
+2026-07-28 12:00:55 | INFO     | data.pipeline:89 | TSLA: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:55 | INFO     | data.pipeline:48 | TSLA: No new bars available yet.
+2026-07-28 12:00:55 | INFO     | data.pipeline:97 | TSLA: Already up to date — skipping download.
+2026-07-28 12:00:55 | INFO     | data.pipeline:89 | MCD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:55 | INFO     | data.pipeline:48 | MCD: No new bars available yet.
+2026-07-28 12:00:55 | INFO     | data.pipeline:97 | MCD: Already up to date — skipping download.
+2026-07-28 12:00:55 | INFO     | data.pipeline:89 | KO: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:56 | INFO     | data.pipeline:48 | KO: No new bars available yet.
+2026-07-28 12:00:56 | INFO     | data.pipeline:97 | KO: Already up to date — skipping download.
+2026-07-28 12:00:56 | INFO     | data.pipeline:89 | WMT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:56 | INFO     | data.pipeline:48 | WMT: No new bars available yet.
+2026-07-28 12:00:56 | INFO     | data.pipeline:97 | WMT: Already up to date — skipping download.
+2026-07-28 12:00:56 | INFO     | data.pipeline:89 | PG: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:56 | INFO     | data.pipeline:48 | PG: No new bars available yet.
+2026-07-28 12:00:56 | INFO     | data.pipeline:97 | PG: Already up to date — skipping download.
+2026-07-28 12:00:56 | INFO     | data.pipeline:89 | COST: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:56 | INFO     | data.pipeline:48 | COST: No new bars available yet.
+2026-07-28 12:00:56 | INFO     | data.pipeline:97 | COST: Already up to date — skipping download.
+2026-07-28 12:00:56 | INFO     | data.pipeline:89 | NKE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:56 | INFO     | data.pipeline:48 | NKE: No new bars available yet.
+2026-07-28 12:00:56 | INFO     | data.pipeline:97 | NKE: Already up to date — skipping download.
+2026-07-28 12:00:56 | INFO     | data.pipeline:89 | SBUX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:57 | INFO     | data.pipeline:48 | SBUX: No new bars available yet.
+2026-07-28 12:00:57 | INFO     | data.pipeline:97 | SBUX: Already up to date — skipping download.
+2026-07-28 12:00:57 | INFO     | data.pipeline:89 | TGT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:57 | INFO     | data.pipeline:48 | TGT: No new bars available yet.
+2026-07-28 12:00:57 | INFO     | data.pipeline:97 | TGT: Already up to date — skipping download.
+2026-07-28 12:00:57 | INFO     | data.pipeline:89 | LULU: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:58 | INFO     | data.pipeline:48 | LULU: No new bars available yet.
+2026-07-28 12:00:58 | INFO     | data.pipeline:97 | LULU: Already up to date — skipping download.
+2026-07-28 12:00:58 | INFO     | data.pipeline:89 | JPM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:58 | INFO     | data.pipeline:48 | JPM: No new bars available yet.
+2026-07-28 12:00:58 | INFO     | data.pipeline:97 | JPM: Already up to date — skipping download.
+2026-07-28 12:00:58 | INFO     | data.pipeline:89 | BAC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:58 | INFO     | data.pipeline:48 | BAC: No new bars available yet.
+2026-07-28 12:00:58 | INFO     | data.pipeline:97 | BAC: Already up to date — skipping download.
+2026-07-28 12:00:58 | INFO     | data.pipeline:89 | GS: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:58 | INFO     | data.pipeline:48 | GS: No new bars available yet.
+2026-07-28 12:00:58 | INFO     | data.pipeline:97 | GS: Already up to date — skipping download.
+2026-07-28 12:00:58 | INFO     | data.pipeline:89 | V: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:58 | INFO     | data.pipeline:48 | V: No new bars available yet.
+2026-07-28 12:00:58 | INFO     | data.pipeline:97 | V: Already up to date — skipping download.
+2026-07-28 12:00:58 | INFO     | data.pipeline:89 | WFC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:58 | INFO     | data.pipeline:48 | WFC: No new bars available yet.
+2026-07-28 12:00:58 | INFO     | data.pipeline:97 | WFC: Already up to date — skipping download.
+2026-07-28 12:00:58 | INFO     | data.pipeline:89 | MS: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:59 | INFO     | data.pipeline:48 | MS: No new bars available yet.
+2026-07-28 12:00:59 | INFO     | data.pipeline:97 | MS: Already up to date — skipping download.
+2026-07-28 12:00:59 | INFO     | data.pipeline:89 | AXP: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:59 | INFO     | data.pipeline:48 | AXP: No new bars available yet.
+2026-07-28 12:00:59 | INFO     | data.pipeline:97 | AXP: Already up to date — skipping download.
+2026-07-28 12:00:59 | INFO     | data.pipeline:89 | C: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:59 | INFO     | data.pipeline:48 | C: No new bars available yet.
+2026-07-28 12:00:59 | INFO     | data.pipeline:97 | C: Already up to date — skipping download.
+2026-07-28 12:00:59 | INFO     | data.pipeline:89 | BLK: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:59 | INFO     | data.pipeline:48 | BLK: No new bars available yet.
+2026-07-28 12:00:59 | INFO     | data.pipeline:97 | BLK: Already up to date — skipping download.
+2026-07-28 12:00:59 | INFO     | data.pipeline:89 | CME: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:00:59 | INFO     | data.pipeline:48 | CME: No new bars available yet.
+2026-07-28 12:00:59 | INFO     | data.pipeline:97 | CME: Already up to date — skipping download.
+2026-07-28 12:00:59 | INFO     | data.pipeline:89 | JNJ: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:00 | INFO     | data.pipeline:48 | JNJ: No new bars available yet.
+2026-07-28 12:01:00 | INFO     | data.pipeline:97 | JNJ: Already up to date — skipping download.
+2026-07-28 12:01:00 | INFO     | data.pipeline:89 | PFE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:00 | INFO     | data.pipeline:48 | PFE: No new bars available yet.
+2026-07-28 12:01:00 | INFO     | data.pipeline:97 | PFE: Already up to date — skipping download.
+2026-07-28 12:01:00 | INFO     | data.pipeline:89 | UNH: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:00 | INFO     | data.pipeline:48 | UNH: No new bars available yet.
+2026-07-28 12:01:00 | INFO     | data.pipeline:97 | UNH: Already up to date — skipping download.
+2026-07-28 12:01:00 | INFO     | data.pipeline:89 | MRK: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:00 | INFO     | data.pipeline:48 | MRK: No new bars available yet.
+2026-07-28 12:01:00 | INFO     | data.pipeline:97 | MRK: Already up to date — skipping download.
+2026-07-28 12:01:00 | INFO     | data.pipeline:89 | ABBV: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:00 | INFO     | data.pipeline:48 | ABBV: No new bars available yet.
+2026-07-28 12:01:00 | INFO     | data.pipeline:97 | ABBV: Already up to date — skipping download.
+2026-07-28 12:01:00 | INFO     | data.pipeline:89 | TMO: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:00 | INFO     | data.pipeline:48 | TMO: No new bars available yet.
+2026-07-28 12:01:00 | INFO     | data.pipeline:97 | TMO: Already up to date — skipping download.
+2026-07-28 12:01:00 | INFO     | data.pipeline:89 | ISRG: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:01 | INFO     | data.pipeline:48 | ISRG: No new bars available yet.
+2026-07-28 12:01:01 | INFO     | data.pipeline:97 | ISRG: Already up to date — skipping download.
+2026-07-28 12:01:01 | INFO     | data.pipeline:89 | DHR: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:01 | INFO     | data.pipeline:48 | DHR: No new bars available yet.
+2026-07-28 12:01:01 | INFO     | data.pipeline:97 | DHR: Already up to date — skipping download.
+2026-07-28 12:01:01 | INFO     | data.pipeline:89 | CAT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:01 | INFO     | data.pipeline:48 | CAT: No new bars available yet.
+2026-07-28 12:01:01 | INFO     | data.pipeline:97 | CAT: Already up to date — skipping download.
+2026-07-28 12:01:01 | INFO     | data.pipeline:89 | BA: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:01 | INFO     | data.pipeline:48 | BA: No new bars available yet.
+2026-07-28 12:01:01 | INFO     | data.pipeline:97 | BA: Already up to date — skipping download.
+2026-07-28 12:01:01 | INFO     | data.pipeline:89 | HON: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:01 | INFO     | data.pipeline:48 | HON: No new bars available yet.
+2026-07-28 12:01:01 | INFO     | data.pipeline:97 | HON: Already up to date — skipping download.
+2026-07-28 12:01:01 | INFO     | data.pipeline:89 | GE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:02 | INFO     | data.pipeline:48 | GE: No new bars available yet.
+2026-07-28 12:01:02 | INFO     | data.pipeline:97 | GE: Already up to date — skipping download.
+2026-07-28 12:01:02 | INFO     | data.pipeline:89 | LMT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:02 | INFO     | data.pipeline:48 | LMT: No new bars available yet.
+2026-07-28 12:01:02 | INFO     | data.pipeline:97 | LMT: Already up to date — skipping download.
+2026-07-28 12:01:02 | INFO     | data.pipeline:89 | RTX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:02 | INFO     | data.pipeline:48 | RTX: No new bars available yet.
+2026-07-28 12:01:02 | INFO     | data.pipeline:97 | RTX: Already up to date — skipping download.
+2026-07-28 12:01:02 | INFO     | data.pipeline:89 | DE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:03 | INFO     | data.pipeline:48 | DE: No new bars available yet.
+2026-07-28 12:01:03 | INFO     | data.pipeline:97 | DE: Already up to date — skipping download.
+2026-07-28 12:01:03 | INFO     | data.pipeline:89 | ETN: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:03 | INFO     | data.pipeline:48 | ETN: No new bars available yet.
+2026-07-28 12:01:03 | INFO     | data.pipeline:97 | ETN: Already up to date — skipping download.
+2026-07-28 12:01:03 | INFO     | data.pipeline:89 | CVX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:03 | INFO     | data.pipeline:48 | CVX: No new bars available yet.
+2026-07-28 12:01:03 | INFO     | data.pipeline:97 | CVX: Already up to date — skipping download.
+2026-07-28 12:01:03 | INFO     | data.pipeline:89 | XOM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:03 | INFO     | data.pipeline:48 | XOM: No new bars available yet.
+2026-07-28 12:01:03 | INFO     | data.pipeline:97 | XOM: Already up to date — skipping download.
+2026-07-28 12:01:03 | INFO     | data.pipeline:89 | SLB: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:03 | INFO     | data.pipeline:48 | SLB: No new bars available yet.
+2026-07-28 12:01:03 | INFO     | data.pipeline:97 | SLB: Already up to date — skipping download.
+2026-07-28 12:01:03 | INFO     | data.pipeline:89 | COP: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:03 | INFO     | data.pipeline:48 | COP: No new bars available yet.
+2026-07-28 12:01:03 | INFO     | data.pipeline:97 | COP: Already up to date — skipping download.
+2026-07-28 12:01:03 | INFO     | data.pipeline:89 | OXY: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:03 | INFO     | data.pipeline:48 | OXY: No new bars available yet.
+2026-07-28 12:01:03 | INFO     | data.pipeline:97 | OXY: Already up to date — skipping download.
+2026-07-28 12:01:03 | INFO     | data.pipeline:89 | LIN: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:03 | INFO     | data.pipeline:48 | LIN: No new bars available yet.
+2026-07-28 12:01:03 | INFO     | data.pipeline:97 | LIN: Already up to date — skipping download.
+2026-07-28 12:01:03 | INFO     | data.pipeline:89 | APD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:04 | INFO     | data.pipeline:48 | APD: No new bars available yet.
+2026-07-28 12:01:04 | INFO     | data.pipeline:97 | APD: Already up to date — skipping download.
+2026-07-28 12:01:04 | INFO     | data.pipeline:89 | FCX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:04 | INFO     | data.pipeline:48 | FCX: No new bars available yet.
+2026-07-28 12:01:04 | INFO     | data.pipeline:97 | FCX: Already up to date — skipping download.
+2026-07-28 12:01:04 | INFO     | data.pipeline:89 | NEM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:04 | INFO     | data.pipeline:48 | NEM: No new bars available yet.
+2026-07-28 12:01:04 | INFO     | data.pipeline:97 | NEM: Already up to date — skipping download.
+2026-07-28 12:01:04 | INFO     | data.pipeline:89 | AMT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:04 | INFO     | data.pipeline:48 | AMT: No new bars available yet.
+2026-07-28 12:01:04 | INFO     | data.pipeline:97 | AMT: Already up to date — skipping download.
+2026-07-28 12:01:04 | INFO     | data.pipeline:89 | PLD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:04 | INFO     | data.pipeline:48 | PLD: No new bars available yet.
+2026-07-28 12:01:04 | INFO     | data.pipeline:97 | PLD: Already up to date — skipping download.
+2026-07-28 12:01:04 | INFO     | data.pipeline:89 | EQIX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:04 | INFO     | data.pipeline:48 | EQIX: No new bars available yet.
+2026-07-28 12:01:04 | INFO     | data.pipeline:97 | EQIX: Already up to date — skipping download.
+2026-07-28 12:01:04 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-07-30 -> 2018-11-01
+2026-07-28 12:01:05 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-28 12:01:05 | INFO     | data.pipeline:97 | SPY: Already up to date — skipping download.
+2026-07-28 12:01:05 | INFO     | data.pipeline:89 | XLK: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:05 | INFO     | data.pipeline:48 | XLK: No new bars available yet.
+2026-07-28 12:01:05 | INFO     | data.pipeline:97 | XLK: Already up to date — skipping download.
+2026-07-28 12:01:05 | INFO     | data.pipeline:89 | XLF: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:05 | INFO     | data.pipeline:48 | XLF: No new bars available yet.
+2026-07-28 12:01:05 | INFO     | data.pipeline:97 | XLF: Already up to date — skipping download.
+2026-07-28 12:01:05 | INFO     | data.pipeline:89 | XLE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:05 | INFO     | data.pipeline:48 | XLE: No new bars available yet.
+2026-07-28 12:01:05 | INFO     | data.pipeline:97 | XLE: Already up to date — skipping download.
+2026-07-28 12:01:05 | INFO     | data.pipeline:89 | XLV: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:05 | INFO     | data.pipeline:48 | XLV: No new bars available yet.
+2026-07-28 12:01:05 | INFO     | data.pipeline:97 | XLV: Already up to date — skipping download.
+2026-07-28 12:01:05 | INFO     | data.pipeline:89 | XLI: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:05 | INFO     | data.pipeline:48 | XLI: No new bars available yet.
+2026-07-28 12:01:05 | INFO     | data.pipeline:97 | XLI: Already up to date — skipping download.
+2026-07-28 12:01:05 | INFO     | data.pipeline:89 | XLY: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:05 | INFO     | data.pipeline:48 | XLY: No new bars available yet.
+2026-07-28 12:01:05 | INFO     | data.pipeline:97 | XLY: Already up to date — skipping download.
+2026-07-28 12:01:05 | INFO     | data.pipeline:89 | XLP: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:05 | INFO     | data.pipeline:48 | XLP: No new bars available yet.
+2026-07-28 12:01:05 | INFO     | data.pipeline:97 | XLP: Already up to date — skipping download.
+2026-07-28 12:01:05 | INFO     | data.pipeline:89 | XLB: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:05 | INFO     | data.pipeline:48 | XLB: No new bars available yet.
+2026-07-28 12:01:05 | INFO     | data.pipeline:97 | XLB: Already up to date — skipping download.
+2026-07-28 12:01:05 | INFO     | data.pipeline:89 | XLRE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:05 | INFO     | data.pipeline:48 | XLRE: No new bars available yet.
+2026-07-28 12:01:05 | INFO     | data.pipeline:97 | XLRE: Already up to date — skipping download.
+2026-07-28 12:01:06 | INFO     | data.pipeline:89 | XLC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:06 | INFO     | data.pipeline:48 | XLC: No new bars available yet.
+2026-07-28 12:01:06 | INFO     | data.pipeline:97 | XLC: Already up to date — skipping download.
+2026-07-28 12:01:06 | INFO     | data.pipeline:89 | XLU: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 12:01:06 | INFO     | data.pipeline:48 | XLU: No new bars available yet.
+2026-07-28 12:01:06 | INFO     | data.pipeline:97 | XLU: Already up to date — skipping download.
+2026-07-28 12:01:06 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-07-28 12:01:06 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-07-30 -> 2018-11-01
+2026-07-28 12:01:07 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-28 12:01:07 | INFO     | data.pipeline:97 | SPY: Already up to date — skipping download.
+2026-07-28 12:01:07 | INFO     | strategy.regime:40 | Market regime: RANGING | SPY $737.58 | SMA50 $744.55 | SMA200 $698.66 | RSI 44.1
+2026-07-28 12:01:07 | INFO     | strategy.scanner:108 | Momentum scan: 63 symbols | Regime: RANGING
+2026-07-28 12:01:10 | INFO     | strategy.scanner:47 | Scanning 63 symbols...
+2026-07-28 12:01:12 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-07-28 12:01:12 | INFO     | utils.broker:19 | Portfolio value : $104,452.04
+2026-07-28 12:01:12 | INFO     | utils.broker:20 | Cash            : $12,888.68
+2026-07-28 12:01:12 | INFO     | utils.broker:21 | Buying power    : $307,932.13
+2026-07-28 18:05:46 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-07-28 18:05:46 | INFO     | utils.broker:19 | Portfolio value : $104,672.74
+2026-07-28 18:05:46 | INFO     | utils.broker:20 | Cash            : $12,888.68
+2026-07-28 18:05:46 | INFO     | utils.broker:21 | Buying power    : $308,550.10
+2026-07-28 18:05:46 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-07-28 18:05:46 | INFO     | data.pipeline:89 | AAPL: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:46 | INFO     | data.pipeline:48 | AAPL: No new bars available yet.
+2026-07-28 18:05:46 | INFO     | data.pipeline:97 | AAPL: Already up to date — skipping download.
+2026-07-28 18:05:46 | INFO     | data.pipeline:89 | MSFT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:46 | INFO     | data.pipeline:48 | MSFT: No new bars available yet.
+2026-07-28 18:05:46 | INFO     | data.pipeline:97 | MSFT: Already up to date — skipping download.
+2026-07-28 18:05:46 | INFO     | data.pipeline:89 | GOOGL: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:46 | INFO     | data.pipeline:48 | GOOGL: No new bars available yet.
+2026-07-28 18:05:46 | INFO     | data.pipeline:97 | GOOGL: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | AMZN: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | AMZN: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | AMZN: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | NVDA: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | NVDA: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | NVDA: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | META: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | META: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | META: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | AMD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | AMD: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | AMD: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | AVGO: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | AVGO: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | AVGO: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | INTC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | INTC: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | INTC: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | NOW: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | NOW: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | NOW: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | CRWD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | CRWD: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | CRWD: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | CRM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | CRM: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | CRM: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | ORCL: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | ORCL: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | ORCL: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | QCOM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | QCOM: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | QCOM: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | AMAT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | AMAT: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | AMAT: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | TSLA: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:47 | INFO     | data.pipeline:48 | TSLA: No new bars available yet.
+2026-07-28 18:05:47 | INFO     | data.pipeline:97 | TSLA: Already up to date — skipping download.
+2026-07-28 18:05:47 | INFO     | data.pipeline:89 | MCD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | MCD: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | MCD: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | KO: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | KO: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | KO: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | WMT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | WMT: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | WMT: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | PG: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | PG: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | PG: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | COST: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | COST: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | COST: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | NKE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | NKE: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | NKE: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | SBUX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | SBUX: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | SBUX: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | TGT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | TGT: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | TGT: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | LULU: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | LULU: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | LULU: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | JPM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | JPM: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | JPM: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | BAC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | BAC: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | BAC: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | GS: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | GS: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | GS: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | V: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | V: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | V: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | WFC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:48 | INFO     | data.pipeline:48 | WFC: No new bars available yet.
+2026-07-28 18:05:48 | INFO     | data.pipeline:97 | WFC: Already up to date — skipping download.
+2026-07-28 18:05:48 | INFO     | data.pipeline:89 | MS: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:49 | INFO     | data.pipeline:48 | MS: No new bars available yet.
+2026-07-28 18:05:49 | INFO     | data.pipeline:97 | MS: Already up to date — skipping download.
+2026-07-28 18:05:49 | INFO     | data.pipeline:89 | AXP: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:49 | INFO     | data.pipeline:48 | AXP: No new bars available yet.
+2026-07-28 18:05:49 | INFO     | data.pipeline:97 | AXP: Already up to date — skipping download.
+2026-07-28 18:05:49 | INFO     | data.pipeline:89 | C: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:49 | INFO     | data.pipeline:48 | C: No new bars available yet.
+2026-07-28 18:05:49 | INFO     | data.pipeline:97 | C: Already up to date — skipping download.
+2026-07-28 18:05:49 | INFO     | data.pipeline:89 | BLK: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:49 | INFO     | data.pipeline:48 | BLK: No new bars available yet.
+2026-07-28 18:05:49 | INFO     | data.pipeline:97 | BLK: Already up to date — skipping download.
+2026-07-28 18:05:49 | INFO     | data.pipeline:89 | CME: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:49 | INFO     | data.pipeline:48 | CME: No new bars available yet.
+2026-07-28 18:05:49 | INFO     | data.pipeline:97 | CME: Already up to date — skipping download.
+2026-07-28 18:05:49 | INFO     | data.pipeline:89 | JNJ: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:49 | INFO     | data.pipeline:48 | JNJ: No new bars available yet.
+2026-07-28 18:05:49 | INFO     | data.pipeline:97 | JNJ: Already up to date — skipping download.
+2026-07-28 18:05:49 | INFO     | data.pipeline:89 | PFE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:49 | INFO     | data.pipeline:48 | PFE: No new bars available yet.
+2026-07-28 18:05:49 | INFO     | data.pipeline:97 | PFE: Already up to date — skipping download.
+2026-07-28 18:05:49 | INFO     | data.pipeline:89 | UNH: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:49 | INFO     | data.pipeline:48 | UNH: No new bars available yet.
+2026-07-28 18:05:49 | INFO     | data.pipeline:97 | UNH: Already up to date — skipping download.
+2026-07-28 18:05:49 | INFO     | data.pipeline:89 | MRK: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:49 | INFO     | data.pipeline:48 | MRK: No new bars available yet.
+2026-07-28 18:05:49 | INFO     | data.pipeline:97 | MRK: Already up to date — skipping download.
+2026-07-28 18:05:49 | INFO     | data.pipeline:89 | ABBV: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:49 | INFO     | data.pipeline:48 | ABBV: No new bars available yet.
+2026-07-28 18:05:49 | INFO     | data.pipeline:97 | ABBV: Already up to date — skipping download.
+2026-07-28 18:05:49 | INFO     | data.pipeline:89 | TMO: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | TMO: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | TMO: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | ISRG: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | ISRG: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | ISRG: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | DHR: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | DHR: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | DHR: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | CAT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | CAT: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | CAT: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | BA: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | BA: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | BA: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | HON: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | HON: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | HON: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | GE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | GE: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | GE: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | LMT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | LMT: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | LMT: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | RTX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | RTX: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | RTX: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | DE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | DE: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | DE: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | ETN: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | ETN: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | ETN: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | CVX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | CVX: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | CVX: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | XOM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | XOM: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | XOM: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | SLB: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | SLB: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | SLB: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | COP: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | COP: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | COP: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | OXY: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:50 | INFO     | data.pipeline:48 | OXY: No new bars available yet.
+2026-07-28 18:05:50 | INFO     | data.pipeline:97 | OXY: Already up to date — skipping download.
+2026-07-28 18:05:50 | INFO     | data.pipeline:89 | LIN: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | LIN: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | LIN: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | APD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | APD: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | APD: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | FCX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | FCX: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | FCX: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | NEM: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | NEM: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | NEM: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | AMT: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | AMT: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | AMT: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | PLD: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | PLD: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | PLD: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | EQIX: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | EQIX: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | EQIX: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-07-30 -> 2018-11-01
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | SPY: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | XLK: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | XLK: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | XLK: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | XLF: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | XLF: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | XLF: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | XLE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | XLE: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | XLE: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | XLV: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | XLV: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | XLV: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | XLI: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | XLI: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | XLI: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | XLY: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:51 | INFO     | data.pipeline:48 | XLY: No new bars available yet.
+2026-07-28 18:05:51 | INFO     | data.pipeline:97 | XLY: Already up to date — skipping download.
+2026-07-28 18:05:51 | INFO     | data.pipeline:89 | XLP: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:52 | INFO     | data.pipeline:48 | XLP: No new bars available yet.
+2026-07-28 18:05:52 | INFO     | data.pipeline:97 | XLP: Already up to date — skipping download.
+2026-07-28 18:05:52 | INFO     | data.pipeline:89 | XLB: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:52 | INFO     | data.pipeline:48 | XLB: No new bars available yet.
+2026-07-28 18:05:52 | INFO     | data.pipeline:97 | XLB: Already up to date — skipping download.
+2026-07-28 18:05:52 | INFO     | data.pipeline:89 | XLRE: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:52 | INFO     | data.pipeline:48 | XLRE: No new bars available yet.
+2026-07-28 18:05:52 | INFO     | data.pipeline:97 | XLRE: Already up to date — skipping download.
+2026-07-28 18:05:52 | INFO     | data.pipeline:89 | XLC: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:52 | INFO     | data.pipeline:48 | XLC: No new bars available yet.
+2026-07-28 18:05:52 | INFO     | data.pipeline:97 | XLC: Already up to date — skipping download.
+2026-07-28 18:05:52 | INFO     | data.pipeline:89 | XLU: Backfilling 2016-07-30 -> 2020-07-27
+2026-07-28 18:05:52 | INFO     | data.pipeline:48 | XLU: No new bars available yet.
+2026-07-28 18:05:52 | INFO     | data.pipeline:97 | XLU: Already up to date — skipping download.
+2026-07-28 18:05:52 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-07-28 18:05:52 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-07-30 -> 2018-11-01
+2026-07-28 18:05:52 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-07-28 18:05:52 | INFO     | data.pipeline:97 | SPY: Already up to date — skipping download.
+2026-07-28 18:05:52 | INFO     | strategy.regime:40 | Market regime: RANGING | SPY $737.58 | SMA50 $744.55 | SMA200 $698.66 | RSI 44.1
+2026-07-28 18:05:52 | INFO     | strategy.scanner:108 | Momentum scan: 63 symbols | Regime: RANGING
+2026-07-28 18:05:53 | INFO     | strategy.scanner:47 | Scanning 63 symbols...
+2026-07-28 18:05:54 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-07-28 18:05:54 | INFO     | utils.broker:19 | Portfolio value : $104,682.09
+2026-07-28 18:05:54 | INFO     | utils.broker:20 | Cash            : $12,888.68
+2026-07-28 18:05:54 | INFO     | utils.broker:21 | Buying power    : $308,576.28
+2026-08-26 09:47:50 | INFO     | utils.logger:13 | Logger initialized
+2026-08-26 09:47:57 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-08-26 09:47:57 | INFO     | utils.broker:19 | Portfolio value : $104,813.48
+2026-08-26 09:47:57 | INFO     | utils.broker:20 | Cash            : $-13,026.96
+2026-08-26 09:47:57 | INFO     | utils.broker:21 | Buying power    : $277,845.39
+2026-08-26 09:47:57 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-08-26 09:47:57 | INFO     | data.pipeline:89 | AAPL: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:58 | INFO     | data.pipeline:48 | AAPL: No new bars available yet.
+2026-08-26 09:47:58 | INFO     | data.pipeline:115 | AAPL: Stored 21 rows
+2026-08-26 09:47:58 | INFO     | data.pipeline:89 | MSFT: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:58 | INFO     | data.pipeline:48 | MSFT: No new bars available yet.
+2026-08-26 09:47:58 | INFO     | data.pipeline:115 | MSFT: Stored 21 rows
+2026-08-26 09:47:58 | INFO     | data.pipeline:89 | GOOGL: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:58 | INFO     | data.pipeline:48 | GOOGL: No new bars available yet.
+2026-08-26 09:47:58 | INFO     | data.pipeline:115 | GOOGL: Stored 21 rows
+2026-08-26 09:47:58 | INFO     | data.pipeline:89 | AMZN: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:58 | INFO     | data.pipeline:48 | AMZN: No new bars available yet.
+2026-08-26 09:47:58 | INFO     | data.pipeline:115 | AMZN: Stored 21 rows
+2026-08-26 09:47:58 | INFO     | data.pipeline:89 | NVDA: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:58 | INFO     | data.pipeline:48 | NVDA: No new bars available yet.
+2026-08-26 09:47:58 | INFO     | data.pipeline:115 | NVDA: Stored 21 rows
+2026-08-26 09:47:58 | INFO     | data.pipeline:89 | META: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:58 | INFO     | data.pipeline:48 | META: No new bars available yet.
+2026-08-26 09:47:58 | INFO     | data.pipeline:115 | META: Stored 21 rows
+2026-08-26 09:47:58 | INFO     | data.pipeline:89 | AMD: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:58 | INFO     | data.pipeline:48 | AMD: No new bars available yet.
+2026-08-26 09:47:58 | INFO     | data.pipeline:115 | AMD: Stored 21 rows
+2026-08-26 09:47:59 | INFO     | data.pipeline:89 | AVGO: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:59 | INFO     | data.pipeline:48 | AVGO: No new bars available yet.
+2026-08-26 09:47:59 | INFO     | data.pipeline:115 | AVGO: Stored 21 rows
+2026-08-26 09:47:59 | INFO     | data.pipeline:89 | INTC: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:59 | INFO     | data.pipeline:48 | INTC: No new bars available yet.
+2026-08-26 09:47:59 | INFO     | data.pipeline:115 | INTC: Stored 21 rows
+2026-08-26 09:47:59 | INFO     | data.pipeline:89 | NOW: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:59 | INFO     | data.pipeline:48 | NOW: No new bars available yet.
+2026-08-26 09:47:59 | INFO     | data.pipeline:115 | NOW: Stored 21 rows
+2026-08-26 09:47:59 | INFO     | data.pipeline:89 | CRWD: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:59 | INFO     | data.pipeline:48 | CRWD: No new bars available yet.
+2026-08-26 09:47:59 | INFO     | data.pipeline:115 | CRWD: Stored 21 rows
+2026-08-26 09:47:59 | INFO     | data.pipeline:89 | CRM: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:59 | INFO     | data.pipeline:48 | CRM: No new bars available yet.
+2026-08-26 09:47:59 | INFO     | data.pipeline:115 | CRM: Stored 21 rows
+2026-08-26 09:47:59 | INFO     | data.pipeline:89 | ORCL: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:59 | INFO     | data.pipeline:48 | ORCL: No new bars available yet.
+2026-08-26 09:47:59 | INFO     | data.pipeline:115 | ORCL: Stored 21 rows
+2026-08-26 09:47:59 | INFO     | data.pipeline:89 | QCOM: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:47:59 | INFO     | data.pipeline:48 | QCOM: No new bars available yet.
+2026-08-26 09:48:00 | INFO     | data.pipeline:115 | QCOM: Stored 21 rows
+2026-08-26 09:48:00 | INFO     | data.pipeline:89 | AMAT: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:00 | INFO     | data.pipeline:48 | AMAT: No new bars available yet.
+2026-08-26 09:48:00 | INFO     | data.pipeline:115 | AMAT: Stored 21 rows
+2026-08-26 09:48:00 | INFO     | data.pipeline:89 | TSLA: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:00 | INFO     | data.pipeline:48 | TSLA: No new bars available yet.
+2026-08-26 09:48:00 | INFO     | data.pipeline:115 | TSLA: Stored 21 rows
+2026-08-26 09:48:00 | INFO     | data.pipeline:89 | MCD: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:00 | INFO     | data.pipeline:48 | MCD: No new bars available yet.
+2026-08-26 09:48:00 | INFO     | data.pipeline:115 | MCD: Stored 21 rows
+2026-08-26 09:48:00 | INFO     | data.pipeline:89 | KO: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:00 | INFO     | data.pipeline:48 | KO: No new bars available yet.
+2026-08-26 09:48:00 | INFO     | data.pipeline:115 | KO: Stored 21 rows
+2026-08-26 09:48:00 | INFO     | data.pipeline:89 | WMT: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:00 | INFO     | data.pipeline:48 | WMT: No new bars available yet.
+2026-08-26 09:48:00 | INFO     | data.pipeline:115 | WMT: Stored 21 rows
+2026-08-26 09:48:00 | INFO     | data.pipeline:89 | PG: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:00 | INFO     | data.pipeline:48 | PG: No new bars available yet.
+2026-08-26 09:48:00 | INFO     | data.pipeline:115 | PG: Stored 21 rows
+2026-08-26 09:48:00 | INFO     | data.pipeline:89 | COST: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:01 | INFO     | data.pipeline:48 | COST: No new bars available yet.
+2026-08-26 09:48:01 | INFO     | data.pipeline:115 | COST: Stored 21 rows
+2026-08-26 09:48:01 | INFO     | data.pipeline:89 | NKE: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:01 | INFO     | data.pipeline:48 | NKE: No new bars available yet.
+2026-08-26 09:48:01 | INFO     | data.pipeline:115 | NKE: Stored 21 rows
+2026-08-26 09:48:01 | INFO     | data.pipeline:89 | SBUX: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:01 | INFO     | data.pipeline:48 | SBUX: No new bars available yet.
+2026-08-26 09:48:01 | INFO     | data.pipeline:115 | SBUX: Stored 21 rows
+2026-08-26 09:48:01 | INFO     | data.pipeline:89 | TGT: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:01 | INFO     | data.pipeline:48 | TGT: No new bars available yet.
+2026-08-26 09:48:01 | INFO     | data.pipeline:115 | TGT: Stored 21 rows
+2026-08-26 09:48:01 | INFO     | data.pipeline:89 | LULU: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:01 | INFO     | data.pipeline:48 | LULU: No new bars available yet.
+2026-08-26 09:48:01 | INFO     | data.pipeline:115 | LULU: Stored 21 rows
+2026-08-26 09:48:01 | INFO     | data.pipeline:89 | JPM: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:01 | INFO     | data.pipeline:48 | JPM: No new bars available yet.
+2026-08-26 09:48:01 | INFO     | data.pipeline:115 | JPM: Stored 21 rows
+2026-08-26 09:48:01 | INFO     | data.pipeline:89 | BAC: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:01 | INFO     | data.pipeline:48 | BAC: No new bars available yet.
+2026-08-26 09:48:01 | INFO     | data.pipeline:115 | BAC: Stored 21 rows
+2026-08-26 09:48:01 | INFO     | data.pipeline:89 | GS: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:02 | INFO     | data.pipeline:48 | GS: No new bars available yet.
+2026-08-26 09:48:02 | INFO     | data.pipeline:115 | GS: Stored 21 rows
+2026-08-26 09:48:02 | INFO     | data.pipeline:89 | V: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:02 | INFO     | data.pipeline:48 | V: No new bars available yet.
+2026-08-26 09:48:02 | INFO     | data.pipeline:115 | V: Stored 21 rows
+2026-08-26 09:48:02 | INFO     | data.pipeline:89 | WFC: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:02 | INFO     | data.pipeline:48 | WFC: No new bars available yet.
+2026-08-26 09:48:02 | INFO     | data.pipeline:115 | WFC: Stored 21 rows
+2026-08-26 09:48:02 | INFO     | data.pipeline:89 | MS: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:02 | INFO     | data.pipeline:48 | MS: No new bars available yet.
+2026-08-26 09:48:02 | INFO     | data.pipeline:115 | MS: Stored 21 rows
+2026-08-26 09:48:02 | INFO     | data.pipeline:89 | AXP: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:02 | INFO     | data.pipeline:48 | AXP: No new bars available yet.
+2026-08-26 09:48:02 | INFO     | data.pipeline:115 | AXP: Stored 21 rows
+2026-08-26 09:48:02 | INFO     | data.pipeline:89 | C: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:02 | INFO     | data.pipeline:48 | C: No new bars available yet.
+2026-08-26 09:48:02 | INFO     | data.pipeline:115 | C: Stored 21 rows
+2026-08-26 09:48:02 | INFO     | data.pipeline:89 | BLK: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:02 | INFO     | data.pipeline:48 | BLK: No new bars available yet.
+2026-08-26 09:48:02 | INFO     | data.pipeline:115 | BLK: Stored 21 rows
+2026-08-26 09:48:02 | INFO     | data.pipeline:89 | CME: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | CME: No new bars available yet.
+2026-08-26 09:48:03 | INFO     | data.pipeline:115 | CME: Stored 21 rows
+2026-08-26 09:48:03 | INFO     | data.pipeline:89 | JNJ: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | JNJ: No new bars available yet.
+2026-08-26 09:48:03 | INFO     | data.pipeline:115 | JNJ: Stored 21 rows
+2026-08-26 09:48:03 | INFO     | data.pipeline:89 | PFE: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | PFE: No new bars available yet.
+2026-08-26 09:48:03 | INFO     | data.pipeline:115 | PFE: Stored 21 rows
+2026-08-26 09:48:03 | INFO     | data.pipeline:89 | UNH: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | UNH: No new bars available yet.
+2026-08-26 09:48:03 | INFO     | data.pipeline:115 | UNH: Stored 21 rows
+2026-08-26 09:48:03 | INFO     | data.pipeline:89 | MRK: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | MRK: No new bars available yet.
+2026-08-26 09:48:03 | INFO     | data.pipeline:115 | MRK: Stored 21 rows
+2026-08-26 09:48:03 | INFO     | data.pipeline:89 | ABBV: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | ABBV: No new bars available yet.
+2026-08-26 09:48:03 | INFO     | data.pipeline:115 | ABBV: Stored 21 rows
+2026-08-26 09:48:03 | INFO     | data.pipeline:89 | TMO: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | TMO: No new bars available yet.
+2026-08-26 09:48:03 | INFO     | data.pipeline:115 | TMO: Stored 21 rows
+2026-08-26 09:48:03 | INFO     | data.pipeline:89 | ISRG: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | ISRG: No new bars available yet.
+2026-08-26 09:48:03 | INFO     | data.pipeline:115 | ISRG: Stored 21 rows
+2026-08-26 09:48:03 | INFO     | data.pipeline:89 | DHR: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | DHR: No new bars available yet.
+2026-08-26 09:48:03 | INFO     | data.pipeline:115 | DHR: Stored 21 rows
+2026-08-26 09:48:03 | INFO     | data.pipeline:89 | CAT: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | CAT: No new bars available yet.
+2026-08-26 09:48:03 | INFO     | data.pipeline:115 | CAT: Stored 21 rows
+2026-08-26 09:48:03 | INFO     | data.pipeline:89 | BA: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:03 | INFO     | data.pipeline:48 | BA: No new bars available yet.
+2026-08-26 09:48:04 | INFO     | data.pipeline:115 | BA: Stored 21 rows
+2026-08-26 09:48:04 | INFO     | data.pipeline:89 | HON: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:04 | INFO     | data.pipeline:48 | HON: No new bars available yet.
+2026-08-26 09:48:04 | INFO     | data.pipeline:115 | HON: Stored 21 rows
+2026-08-26 09:48:04 | INFO     | data.pipeline:89 | GE: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:04 | INFO     | data.pipeline:48 | GE: No new bars available yet.
+2026-08-26 09:48:04 | INFO     | data.pipeline:115 | GE: Stored 21 rows
+2026-08-26 09:48:04 | INFO     | data.pipeline:89 | LMT: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:04 | INFO     | data.pipeline:48 | LMT: No new bars available yet.
+2026-08-26 09:48:04 | INFO     | data.pipeline:115 | LMT: Stored 21 rows
+2026-08-26 09:48:04 | INFO     | data.pipeline:89 | RTX: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:04 | INFO     | data.pipeline:48 | RTX: No new bars available yet.
+2026-08-26 09:48:04 | INFO     | data.pipeline:115 | RTX: Stored 21 rows
+2026-08-26 09:48:04 | INFO     | data.pipeline:89 | DE: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:04 | INFO     | data.pipeline:48 | DE: No new bars available yet.
+2026-08-26 09:48:04 | INFO     | data.pipeline:115 | DE: Stored 21 rows
+2026-08-26 09:48:04 | INFO     | data.pipeline:89 | ETN: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:04 | INFO     | data.pipeline:48 | ETN: No new bars available yet.
+2026-08-26 09:48:04 | INFO     | data.pipeline:115 | ETN: Stored 21 rows
+2026-08-26 09:48:04 | INFO     | data.pipeline:89 | CVX: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:04 | INFO     | data.pipeline:48 | CVX: No new bars available yet.
+2026-08-26 09:48:04 | INFO     | data.pipeline:115 | CVX: Stored 21 rows
+2026-08-26 09:48:04 | INFO     | data.pipeline:89 | XOM: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:04 | INFO     | data.pipeline:48 | XOM: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | XOM: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | SLB: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | SLB: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | SLB: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | COP: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | COP: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | COP: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | OXY: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | OXY: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | OXY: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | LIN: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | LIN: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | LIN: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | APD: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | APD: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | APD: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | FCX: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | FCX: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | FCX: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | NEM: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | NEM: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | NEM: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | AMT: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | AMT: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | AMT: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | PLD: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | PLD: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | PLD: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | EQIX: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | EQIX: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | EQIX: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-08-28 -> 2018-11-01
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | SPY: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | XLK: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | XLK: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | XLK: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | XLF: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | XLF: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | XLF: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | XLE: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:05 | INFO     | data.pipeline:48 | XLE: No new bars available yet.
+2026-08-26 09:48:05 | INFO     | data.pipeline:115 | XLE: Stored 21 rows
+2026-08-26 09:48:05 | INFO     | data.pipeline:89 | XLV: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:06 | INFO     | data.pipeline:48 | XLV: No new bars available yet.
+2026-08-26 09:48:06 | INFO     | data.pipeline:115 | XLV: Stored 21 rows
+2026-08-26 09:48:06 | INFO     | data.pipeline:89 | XLI: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:06 | INFO     | data.pipeline:48 | XLI: No new bars available yet.
+2026-08-26 09:48:06 | INFO     | data.pipeline:115 | XLI: Stored 21 rows
+2026-08-26 09:48:06 | INFO     | data.pipeline:89 | XLY: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:06 | INFO     | data.pipeline:48 | XLY: No new bars available yet.
+2026-08-26 09:48:06 | INFO     | data.pipeline:115 | XLY: Stored 21 rows
+2026-08-26 09:48:06 | INFO     | data.pipeline:89 | XLP: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:06 | INFO     | data.pipeline:48 | XLP: No new bars available yet.
+2026-08-26 09:48:06 | INFO     | data.pipeline:115 | XLP: Stored 21 rows
+2026-08-26 09:48:06 | INFO     | data.pipeline:89 | XLB: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:06 | INFO     | data.pipeline:48 | XLB: No new bars available yet.
+2026-08-26 09:48:06 | INFO     | data.pipeline:115 | XLB: Stored 21 rows
+2026-08-26 09:48:06 | INFO     | data.pipeline:89 | XLRE: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:06 | INFO     | data.pipeline:48 | XLRE: No new bars available yet.
+2026-08-26 09:48:06 | INFO     | data.pipeline:115 | XLRE: Stored 21 rows
+2026-08-26 09:48:06 | INFO     | data.pipeline:89 | XLC: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:06 | INFO     | data.pipeline:48 | XLC: No new bars available yet.
+2026-08-26 09:48:06 | INFO     | data.pipeline:115 | XLC: Stored 21 rows
+2026-08-26 09:48:06 | INFO     | data.pipeline:89 | XLU: Backfilling 2016-08-28 -> 2020-07-27
+2026-08-26 09:48:06 | INFO     | data.pipeline:48 | XLU: No new bars available yet.
+2026-08-26 09:48:06 | INFO     | data.pipeline:115 | XLU: Stored 21 rows
+2026-08-26 09:48:06 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-08-26 09:48:06 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-08-28 -> 2018-11-01
+2026-08-26 09:48:06 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-08-26 09:48:06 | INFO     | data.pipeline:97 | SPY: Already up to date — skipping download.
+2026-08-26 09:48:06 | INFO     | strategy.regime:40 | Market regime: TRENDING_UP | SPY $766.21 | SMA50 $752.88 | SMA200 $708.54 | RSI 54.7
+2026-08-26 09:48:06 | INFO     | strategy.scanner:108 | Momentum scan: 63 symbols | Regime: TRENDING_UP
+2026-08-26 09:48:12 | INFO     | strategy.scanner:47 | Scanning 63 symbols...
+2026-08-26 09:48:13 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-08-26 09:48:13 | INFO     | utils.broker:19 | Portfolio value : $104,866.19
+2026-08-26 09:48:13 | INFO     | utils.broker:20 | Cash            : $-13,026.96
+2026-08-26 09:48:13 | INFO     | utils.broker:21 | Buying power    : $277,992.97
+2026-08-26 09:48:13 | INFO     | strategy.executor:70 | JPM: Removing stale state — bracket order closed this position.
+2026-08-26 09:48:13 | INFO     | strategy.executor:70 | AAPL: Removing stale state — bracket order closed this position.
+2026-08-26 09:48:13 | INFO     | strategy.executor:70 | BAC: Removing stale state — bracket order closed this position.
+2026-08-26 09:48:13 | INFO     | strategy.executor:70 | UNH: Removing stale state — bracket order closed this position.
+2026-08-26 09:48:13 | INFO     | strategy.executor:70 | GOOGL: Removing stale state — bracket order closed this position.
+2026-08-26 09:48:13 | INFO     | strategy.executor:291 | BLK: Initialised missing state from broker position.
+2026-08-26 09:48:13 | INFO     | strategy.executor:291 | COP: Initialised missing state from broker position.
+2026-08-26 09:48:13 | INFO     | strategy.executor:291 | FCX: Initialised missing state from broker position.
+2026-08-26 09:48:13 | INFO     | strategy.executor:291 | SLB: Initialised missing state from broker position.
+2026-08-26 09:48:13 | INFO     | strategy.executor:291 | TGT: Initialised missing state from broker position.
+2026-08-26 09:48:13 | INFO     | strategy.executor:291 | TMO: Initialised missing state from broker position.
+2026-08-26 09:48:13 | WARNING  | strategy.executor:123 | Cash $-13,026.96 is below the minimum buffer $5,000 — halting new entries to avoid margin.
+2026-09-05 14:46:31 | INFO     | utils.logger:13 | Logger initialized
+2026-09-07 13:01:03 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-09-07 13:01:04 | INFO     | utils.broker:19 | Portfolio value : $103,935.22
+2026-09-07 13:01:04 | INFO     | utils.broker:20 | Cash            : $5,076.38
+2026-09-07 13:01:04 | INFO     | utils.broker:21 | Buying power    : $297,110.27
+2026-09-07 13:01:05 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-09-07 13:01:06 | INFO     | data.pipeline:89 | AAPL: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:07 | INFO     | data.pipeline:48 | AAPL: No new bars available yet.
+2026-09-07 13:01:11 | INFO     | data.pipeline:115 | AAPL: Stored 7 rows
+2026-09-07 13:01:11 | INFO     | data.pipeline:89 | MSFT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:11 | INFO     | data.pipeline:48 | MSFT: No new bars available yet.
+2026-09-07 13:01:12 | INFO     | data.pipeline:115 | MSFT: Stored 7 rows
+2026-09-07 13:01:12 | INFO     | data.pipeline:89 | GOOGL: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:12 | INFO     | data.pipeline:48 | GOOGL: No new bars available yet.
+2026-09-07 13:01:12 | INFO     | data.pipeline:115 | GOOGL: Stored 7 rows
+2026-09-07 13:01:12 | INFO     | data.pipeline:89 | AMZN: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:12 | INFO     | data.pipeline:48 | AMZN: No new bars available yet.
+2026-09-07 13:01:12 | INFO     | data.pipeline:115 | AMZN: Stored 7 rows
+2026-09-07 13:01:12 | INFO     | data.pipeline:89 | NVDA: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:12 | INFO     | data.pipeline:48 | NVDA: No new bars available yet.
+2026-09-07 13:01:12 | INFO     | data.pipeline:115 | NVDA: Stored 7 rows
+2026-09-07 13:01:12 | INFO     | data.pipeline:89 | META: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:12 | INFO     | data.pipeline:48 | META: No new bars available yet.
+2026-09-07 13:01:12 | INFO     | data.pipeline:115 | META: Stored 7 rows
+2026-09-07 13:01:12 | INFO     | data.pipeline:89 | AMD: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:12 | INFO     | data.pipeline:48 | AMD: No new bars available yet.
+2026-09-07 13:01:13 | INFO     | data.pipeline:115 | AMD: Stored 7 rows
+2026-09-07 13:01:13 | INFO     | data.pipeline:89 | AVGO: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:13 | INFO     | data.pipeline:48 | AVGO: No new bars available yet.
+2026-09-07 13:01:13 | INFO     | data.pipeline:115 | AVGO: Stored 7 rows
+2026-09-07 13:01:13 | INFO     | data.pipeline:89 | INTC: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:13 | INFO     | data.pipeline:48 | INTC: No new bars available yet.
+2026-09-07 13:01:13 | INFO     | data.pipeline:115 | INTC: Stored 7 rows
+2026-09-07 13:01:13 | INFO     | data.pipeline:89 | NOW: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:13 | INFO     | data.pipeline:48 | NOW: No new bars available yet.
+2026-09-07 13:01:13 | INFO     | data.pipeline:115 | NOW: Stored 7 rows
+2026-09-07 13:01:13 | INFO     | data.pipeline:89 | CRWD: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:13 | INFO     | data.pipeline:48 | CRWD: No new bars available yet.
+2026-09-07 13:01:13 | INFO     | data.pipeline:115 | CRWD: Stored 7 rows
+2026-09-07 13:01:13 | INFO     | data.pipeline:89 | CRM: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:13 | INFO     | data.pipeline:48 | CRM: No new bars available yet.
+2026-09-07 13:01:13 | INFO     | data.pipeline:115 | CRM: Stored 7 rows
+2026-09-07 13:01:13 | INFO     | data.pipeline:89 | ORCL: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:13 | INFO     | data.pipeline:48 | ORCL: No new bars available yet.
+2026-09-07 13:01:14 | INFO     | data.pipeline:115 | ORCL: Stored 7 rows
+2026-09-07 13:01:14 | INFO     | data.pipeline:89 | QCOM: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:14 | INFO     | data.pipeline:48 | QCOM: No new bars available yet.
+2026-09-07 13:01:14 | INFO     | data.pipeline:115 | QCOM: Stored 7 rows
+2026-09-07 13:01:14 | INFO     | data.pipeline:89 | AMAT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:14 | INFO     | data.pipeline:48 | AMAT: No new bars available yet.
+2026-09-07 13:01:14 | INFO     | data.pipeline:115 | AMAT: Stored 7 rows
+2026-09-07 13:01:14 | INFO     | data.pipeline:89 | TSLA: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:14 | INFO     | data.pipeline:48 | TSLA: No new bars available yet.
+2026-09-07 13:01:14 | INFO     | data.pipeline:115 | TSLA: Stored 7 rows
+2026-09-07 13:01:14 | INFO     | data.pipeline:89 | MCD: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:14 | INFO     | data.pipeline:48 | MCD: No new bars available yet.
+2026-09-07 13:01:14 | INFO     | data.pipeline:115 | MCD: Stored 7 rows
+2026-09-07 13:01:14 | INFO     | data.pipeline:89 | KO: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:14 | INFO     | data.pipeline:48 | KO: No new bars available yet.
+2026-09-07 13:01:14 | INFO     | data.pipeline:115 | KO: Stored 7 rows
+2026-09-07 13:01:14 | INFO     | data.pipeline:89 | WMT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:14 | INFO     | data.pipeline:48 | WMT: No new bars available yet.
+2026-09-07 13:01:14 | INFO     | data.pipeline:115 | WMT: Stored 7 rows
+2026-09-07 13:01:14 | INFO     | data.pipeline:89 | PG: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:14 | INFO     | data.pipeline:48 | PG: No new bars available yet.
+2026-09-07 13:01:15 | INFO     | data.pipeline:115 | PG: Stored 7 rows
+2026-09-07 13:01:15 | INFO     | data.pipeline:89 | COST: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:15 | INFO     | data.pipeline:48 | COST: No new bars available yet.
+2026-09-07 13:01:15 | INFO     | data.pipeline:115 | COST: Stored 7 rows
+2026-09-07 13:01:15 | INFO     | data.pipeline:89 | NKE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:15 | INFO     | data.pipeline:48 | NKE: No new bars available yet.
+2026-09-07 13:01:15 | INFO     | data.pipeline:115 | NKE: Stored 7 rows
+2026-09-07 13:01:15 | INFO     | data.pipeline:89 | SBUX: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:15 | INFO     | data.pipeline:48 | SBUX: No new bars available yet.
+2026-09-07 13:01:15 | INFO     | data.pipeline:115 | SBUX: Stored 7 rows
+2026-09-07 13:01:15 | INFO     | data.pipeline:89 | TGT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:15 | INFO     | data.pipeline:48 | TGT: No new bars available yet.
+2026-09-07 13:01:15 | INFO     | data.pipeline:115 | TGT: Stored 7 rows
+2026-09-07 13:01:15 | INFO     | data.pipeline:89 | LULU: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:15 | INFO     | data.pipeline:48 | LULU: No new bars available yet.
+2026-09-07 13:01:15 | INFO     | data.pipeline:115 | LULU: Stored 7 rows
+2026-09-07 13:01:15 | INFO     | data.pipeline:89 | JPM: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:15 | INFO     | data.pipeline:48 | JPM: No new bars available yet.
+2026-09-07 13:01:16 | INFO     | data.pipeline:115 | JPM: Stored 7 rows
+2026-09-07 13:01:16 | INFO     | data.pipeline:89 | BAC: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:16 | INFO     | data.pipeline:48 | BAC: No new bars available yet.
+2026-09-07 13:01:16 | INFO     | data.pipeline:115 | BAC: Stored 7 rows
+2026-09-07 13:01:16 | INFO     | data.pipeline:89 | GS: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:16 | INFO     | data.pipeline:48 | GS: No new bars available yet.
+2026-09-07 13:01:16 | INFO     | data.pipeline:115 | GS: Stored 7 rows
+2026-09-07 13:01:16 | INFO     | data.pipeline:89 | V: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:16 | INFO     | data.pipeline:48 | V: No new bars available yet.
+2026-09-07 13:01:16 | INFO     | data.pipeline:115 | V: Stored 7 rows
+2026-09-07 13:01:16 | INFO     | data.pipeline:89 | WFC: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:16 | INFO     | data.pipeline:48 | WFC: No new bars available yet.
+2026-09-07 13:01:16 | INFO     | data.pipeline:115 | WFC: Stored 7 rows
+2026-09-07 13:01:16 | INFO     | data.pipeline:89 | MS: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:16 | INFO     | data.pipeline:48 | MS: No new bars available yet.
+2026-09-07 13:01:16 | INFO     | data.pipeline:115 | MS: Stored 7 rows
+2026-09-07 13:01:16 | INFO     | data.pipeline:89 | AXP: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:16 | INFO     | data.pipeline:48 | AXP: No new bars available yet.
+2026-09-07 13:01:16 | INFO     | data.pipeline:115 | AXP: Stored 7 rows
+2026-09-07 13:01:16 | INFO     | data.pipeline:89 | C: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:16 | INFO     | data.pipeline:48 | C: No new bars available yet.
+2026-09-07 13:01:16 | INFO     | data.pipeline:115 | C: Stored 7 rows
+2026-09-07 13:01:16 | INFO     | data.pipeline:89 | BLK: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:17 | INFO     | data.pipeline:48 | BLK: No new bars available yet.
+2026-09-07 13:01:17 | INFO     | data.pipeline:115 | BLK: Stored 7 rows
+2026-09-07 13:01:17 | INFO     | data.pipeline:89 | CME: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:17 | INFO     | data.pipeline:48 | CME: No new bars available yet.
+2026-09-07 13:01:17 | INFO     | data.pipeline:115 | CME: Stored 7 rows
+2026-09-07 13:01:17 | INFO     | data.pipeline:89 | JNJ: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:17 | INFO     | data.pipeline:48 | JNJ: No new bars available yet.
+2026-09-07 13:01:17 | INFO     | data.pipeline:115 | JNJ: Stored 7 rows
+2026-09-07 13:01:17 | INFO     | data.pipeline:89 | PFE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:17 | INFO     | data.pipeline:48 | PFE: No new bars available yet.
+2026-09-07 13:01:17 | INFO     | data.pipeline:115 | PFE: Stored 7 rows
+2026-09-07 13:01:17 | INFO     | data.pipeline:89 | UNH: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:17 | INFO     | data.pipeline:48 | UNH: No new bars available yet.
+2026-09-07 13:01:17 | INFO     | data.pipeline:115 | UNH: Stored 7 rows
+2026-09-07 13:01:17 | INFO     | data.pipeline:89 | MRK: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:17 | INFO     | data.pipeline:48 | MRK: No new bars available yet.
+2026-09-07 13:01:17 | INFO     | data.pipeline:115 | MRK: Stored 7 rows
+2026-09-07 13:01:17 | INFO     | data.pipeline:89 | ABBV: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:17 | INFO     | data.pipeline:48 | ABBV: No new bars available yet.
+2026-09-07 13:01:17 | INFO     | data.pipeline:115 | ABBV: Stored 7 rows
+2026-09-07 13:01:17 | INFO     | data.pipeline:89 | TMO: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:17 | INFO     | data.pipeline:48 | TMO: No new bars available yet.
+2026-09-07 13:01:17 | INFO     | data.pipeline:115 | TMO: Stored 7 rows
+2026-09-07 13:01:17 | INFO     | data.pipeline:89 | ISRG: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:17 | INFO     | data.pipeline:48 | ISRG: No new bars available yet.
+2026-09-07 13:01:17 | INFO     | data.pipeline:115 | ISRG: Stored 7 rows
+2026-09-07 13:01:17 | INFO     | data.pipeline:89 | DHR: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:17 | INFO     | data.pipeline:48 | DHR: No new bars available yet.
+2026-09-07 13:01:18 | INFO     | data.pipeline:115 | DHR: Stored 7 rows
+2026-09-07 13:01:18 | INFO     | data.pipeline:89 | CAT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:18 | INFO     | data.pipeline:48 | CAT: No new bars available yet.
+2026-09-07 13:01:18 | INFO     | data.pipeline:115 | CAT: Stored 7 rows
+2026-09-07 13:01:18 | INFO     | data.pipeline:89 | BA: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:18 | INFO     | data.pipeline:48 | BA: No new bars available yet.
+2026-09-07 13:01:18 | INFO     | data.pipeline:115 | BA: Stored 7 rows
+2026-09-07 13:01:18 | INFO     | data.pipeline:89 | HON: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:18 | INFO     | data.pipeline:48 | HON: No new bars available yet.
+2026-09-07 13:01:18 | INFO     | data.pipeline:115 | HON: Stored 7 rows
+2026-09-07 13:01:18 | INFO     | data.pipeline:89 | GE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:18 | INFO     | data.pipeline:48 | GE: No new bars available yet.
+2026-09-07 13:01:18 | INFO     | data.pipeline:115 | GE: Stored 7 rows
+2026-09-07 13:01:18 | INFO     | data.pipeline:89 | LMT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:18 | INFO     | data.pipeline:48 | LMT: No new bars available yet.
+2026-09-07 13:01:18 | INFO     | data.pipeline:115 | LMT: Stored 7 rows
+2026-09-07 13:01:18 | INFO     | data.pipeline:89 | RTX: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:18 | INFO     | data.pipeline:48 | RTX: No new bars available yet.
+2026-09-07 13:01:18 | INFO     | data.pipeline:115 | RTX: Stored 7 rows
+2026-09-07 13:01:18 | INFO     | data.pipeline:89 | DE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:18 | INFO     | data.pipeline:48 | DE: No new bars available yet.
+2026-09-07 13:01:18 | INFO     | data.pipeline:115 | DE: Stored 7 rows
+2026-09-07 13:01:18 | INFO     | data.pipeline:89 | ETN: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:18 | INFO     | data.pipeline:48 | ETN: No new bars available yet.
+2026-09-07 13:01:18 | INFO     | data.pipeline:115 | ETN: Stored 7 rows
+2026-09-07 13:01:18 | INFO     | data.pipeline:89 | CVX: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:18 | INFO     | data.pipeline:48 | CVX: No new bars available yet.
+2026-09-07 13:01:18 | INFO     | data.pipeline:115 | CVX: Stored 7 rows
+2026-09-07 13:01:18 | INFO     | data.pipeline:89 | XOM: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:18 | INFO     | data.pipeline:48 | XOM: No new bars available yet.
+2026-09-07 13:01:19 | INFO     | data.pipeline:115 | XOM: Stored 7 rows
+2026-09-07 13:01:19 | INFO     | data.pipeline:89 | SLB: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:19 | INFO     | data.pipeline:48 | SLB: No new bars available yet.
+2026-09-07 13:01:19 | INFO     | data.pipeline:115 | SLB: Stored 7 rows
+2026-09-07 13:01:19 | INFO     | data.pipeline:89 | COP: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:19 | INFO     | data.pipeline:48 | COP: No new bars available yet.
+2026-09-07 13:01:19 | INFO     | data.pipeline:115 | COP: Stored 7 rows
+2026-09-07 13:01:19 | INFO     | data.pipeline:89 | OXY: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:19 | INFO     | data.pipeline:48 | OXY: No new bars available yet.
+2026-09-07 13:01:19 | INFO     | data.pipeline:115 | OXY: Stored 7 rows
+2026-09-07 13:01:19 | INFO     | data.pipeline:89 | LIN: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:19 | INFO     | data.pipeline:48 | LIN: No new bars available yet.
+2026-09-07 13:01:19 | INFO     | data.pipeline:115 | LIN: Stored 7 rows
+2026-09-07 13:01:19 | INFO     | data.pipeline:89 | APD: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:19 | INFO     | data.pipeline:48 | APD: No new bars available yet.
+2026-09-07 13:01:19 | INFO     | data.pipeline:115 | APD: Stored 7 rows
+2026-09-07 13:01:19 | INFO     | data.pipeline:89 | FCX: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:19 | INFO     | data.pipeline:48 | FCX: No new bars available yet.
+2026-09-07 13:01:19 | INFO     | data.pipeline:115 | FCX: Stored 7 rows
+2026-09-07 13:01:19 | INFO     | data.pipeline:89 | NEM: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:19 | INFO     | data.pipeline:48 | NEM: No new bars available yet.
+2026-09-07 13:01:19 | INFO     | data.pipeline:115 | NEM: Stored 7 rows
+2026-09-07 13:01:19 | INFO     | data.pipeline:89 | AMT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:19 | INFO     | data.pipeline:48 | AMT: No new bars available yet.
+2026-09-07 13:01:19 | INFO     | data.pipeline:115 | AMT: Stored 7 rows
+2026-09-07 13:01:19 | INFO     | data.pipeline:89 | PLD: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:19 | INFO     | data.pipeline:48 | PLD: No new bars available yet.
+2026-09-07 13:01:19 | INFO     | data.pipeline:115 | PLD: Stored 7 rows
+2026-09-07 13:01:19 | INFO     | data.pipeline:89 | EQIX: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:19 | INFO     | data.pipeline:48 | EQIX: No new bars available yet.
+2026-09-07 13:01:20 | INFO     | data.pipeline:115 | EQIX: Stored 7 rows
+2026-09-07 13:01:20 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-09-09 -> 2018-11-01
+2026-09-07 13:01:20 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-09-07 13:01:20 | INFO     | data.pipeline:115 | SPY: Stored 7 rows
+2026-09-07 13:01:20 | INFO     | data.pipeline:89 | XLK: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:20 | INFO     | data.pipeline:48 | XLK: No new bars available yet.
+2026-09-07 13:01:20 | INFO     | data.pipeline:115 | XLK: Stored 7 rows
+2026-09-07 13:01:20 | INFO     | data.pipeline:89 | XLF: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:20 | INFO     | data.pipeline:48 | XLF: No new bars available yet.
+2026-09-07 13:01:20 | INFO     | data.pipeline:115 | XLF: Stored 7 rows
+2026-09-07 13:01:20 | INFO     | data.pipeline:89 | XLE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:20 | INFO     | data.pipeline:48 | XLE: No new bars available yet.
+2026-09-07 13:01:20 | INFO     | data.pipeline:115 | XLE: Stored 7 rows
+2026-09-07 13:01:20 | INFO     | data.pipeline:89 | XLV: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:20 | INFO     | data.pipeline:48 | XLV: No new bars available yet.
+2026-09-07 13:01:20 | INFO     | data.pipeline:115 | XLV: Stored 7 rows
+2026-09-07 13:01:20 | INFO     | data.pipeline:89 | XLI: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:20 | INFO     | data.pipeline:48 | XLI: No new bars available yet.
+2026-09-07 13:01:20 | INFO     | data.pipeline:115 | XLI: Stored 7 rows
+2026-09-07 13:01:20 | INFO     | data.pipeline:89 | XLY: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:20 | INFO     | data.pipeline:48 | XLY: No new bars available yet.
+2026-09-07 13:01:21 | INFO     | data.pipeline:115 | XLY: Stored 7 rows
+2026-09-07 13:01:21 | INFO     | data.pipeline:89 | XLP: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:21 | INFO     | data.pipeline:48 | XLP: No new bars available yet.
+2026-09-07 13:01:21 | INFO     | data.pipeline:115 | XLP: Stored 7 rows
+2026-09-07 13:01:21 | INFO     | data.pipeline:89 | XLB: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:21 | INFO     | data.pipeline:48 | XLB: No new bars available yet.
+2026-09-07 13:01:21 | INFO     | data.pipeline:115 | XLB: Stored 7 rows
+2026-09-07 13:01:21 | INFO     | data.pipeline:89 | XLRE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:21 | INFO     | data.pipeline:48 | XLRE: No new bars available yet.
+2026-09-07 13:01:21 | INFO     | data.pipeline:115 | XLRE: Stored 7 rows
+2026-09-07 13:01:21 | INFO     | data.pipeline:89 | XLC: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:21 | INFO     | data.pipeline:48 | XLC: No new bars available yet.
+2026-09-07 13:01:21 | INFO     | data.pipeline:115 | XLC: Stored 7 rows
+2026-09-07 13:01:21 | INFO     | data.pipeline:89 | XLU: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:21 | INFO     | data.pipeline:48 | XLU: No new bars available yet.
+2026-09-07 13:01:21 | INFO     | data.pipeline:115 | XLU: Stored 7 rows
+2026-09-07 13:01:21 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-09-07 13:01:21 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-09-09 -> 2018-11-01
+2026-09-07 13:01:21 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-09-07 13:01:21 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-09-07 13:01:22 | INFO     | strategy.regime:40 | Market regime: TRENDING_UP | SPY $770.18 | SMA50 $756.76 | SMA200 $711.86 | RSI 55.7
+2026-09-07 13:01:22 | INFO     | strategy.scanner:108 | Momentum scan: 63 symbols | Regime: TRENDING_UP
+2026-09-07 13:01:30 | INFO     | strategy.scanner:47 | Scanning 63 symbols...
+2026-09-07 13:01:31 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-09-07 13:01:31 | INFO     | utils.broker:19 | Portfolio value : $103,935.22
+2026-09-07 13:01:31 | INFO     | utils.broker:20 | Cash            : $5,076.38
+2026-09-07 13:01:31 | INFO     | utils.broker:21 | Buying power    : $297,110.27
+2026-09-07 13:01:31 | INFO     | strategy.executor:70 | BLK: Removing stale state — bracket order closed this position.
+2026-09-07 13:01:31 | INFO     | strategy.executor:70 | FCX: Removing stale state — bracket order closed this position.
+2026-09-07 13:01:31 | INFO     | strategy.executor:359 | XLI: Time-based exit after 45 days [momentum].
+2026-09-07 13:01:31 | INFO     | utils.broker:56 | Placing SELL order: 86 shares of XLI | time exit (45d)
+2026-09-07 13:01:31 | INFO     | utils.broker:64 | Order placed: f45ff249-9460-4bf2-9a93-a7a75ba435b6 | XLI | sell 86
+2026-09-07 13:01:31 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-09-07 13:01:31 | INFO     | utils.broker:19 | Portfolio value : $103,935.22
+2026-09-07 13:01:31 | INFO     | utils.broker:20 | Cash            : $5,076.38
+2026-09-07 13:01:31 | INFO     | utils.broker:21 | Buying power    : $297,110.27
+2026-09-07 13:01:32 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | AAPL: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | AAPL: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | AAPL: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | MSFT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | MSFT: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | MSFT: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | GOOGL: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | GOOGL: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | GOOGL: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | AMZN: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | AMZN: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | AMZN: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | NVDA: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | NVDA: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | NVDA: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | META: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | META: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | META: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | AMD: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | AMD: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | AMD: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | AVGO: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | AVGO: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | AVGO: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | INTC: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | INTC: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | INTC: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | NOW: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | NOW: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | NOW: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | CRWD: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | CRWD: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | CRWD: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | CRM: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | CRM: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | CRM: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | ORCL: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | ORCL: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | ORCL: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | QCOM: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | QCOM: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | QCOM: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | AMAT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | AMAT: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | AMAT: No new bars available yet.
+2026-09-07 13:01:32 | INFO     | data.pipeline:89 | TSLA: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:32 | INFO     | data.pipeline:48 | TSLA: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | TSLA: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | MCD: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | MCD: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | MCD: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | KO: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | KO: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | KO: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | WMT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | WMT: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | WMT: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | PG: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | PG: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | PG: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | COST: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | COST: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | COST: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | NKE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | NKE: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | NKE: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | SBUX: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | SBUX: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | SBUX: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | TGT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | TGT: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | TGT: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | LULU: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | LULU: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | LULU: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | JPM: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | JPM: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | JPM: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | BAC: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | BAC: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | BAC: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | GS: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | GS: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | GS: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | V: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | V: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | V: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | WFC: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | WFC: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | WFC: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | MS: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | MS: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | MS: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | AXP: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | AXP: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | AXP: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | C: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | C: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | C: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | BLK: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | BLK: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | BLK: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | CME: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | CME: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:48 | CME: No new bars available yet.
+2026-09-07 13:01:33 | INFO     | data.pipeline:89 | JNJ: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | JNJ: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | JNJ: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | PFE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | PFE: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | PFE: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | UNH: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | UNH: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | UNH: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | MRK: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | MRK: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | MRK: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | ABBV: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | ABBV: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | ABBV: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | TMO: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | TMO: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | TMO: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | ISRG: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | ISRG: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | ISRG: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | DHR: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | DHR: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | DHR: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | CAT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | CAT: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | CAT: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | BA: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | BA: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | BA: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | HON: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | HON: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | HON: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | GE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | GE: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | GE: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | LMT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | LMT: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | LMT: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | RTX: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | RTX: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | RTX: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | DE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | DE: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | DE: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | ETN: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | ETN: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | ETN: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | CVX: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | CVX: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | CVX: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | XOM: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | XOM: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | XOM: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | SLB: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | SLB: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:48 | SLB: No new bars available yet.
+2026-09-07 13:01:34 | INFO     | data.pipeline:89 | COP: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | COP: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | COP: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:89 | OXY: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | OXY: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | OXY: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:89 | LIN: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | LIN: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | LIN: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:89 | APD: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | APD: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | APD: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:89 | FCX: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | FCX: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | FCX: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:89 | NEM: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | NEM: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | NEM: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:89 | AMT: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | AMT: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:48 | AMT: No new bars available yet.
+2026-09-07 13:01:35 | INFO     | data.pipeline:89 | PLD: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | PLD: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | PLD: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:89 | EQIX: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | EQIX: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | EQIX: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-09-09 -> 2018-11-01
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:89 | XLK: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | XLK: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | XLK: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:89 | XLF: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | XLF: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | XLF: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:89 | XLE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | XLE: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:48 | XLE: No new bars available yet.
+2026-09-07 13:01:38 | INFO     | data.pipeline:89 | XLV: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:41 | INFO     | data.pipeline:48 | XLV: No new bars available yet.
+2026-09-07 13:01:41 | INFO     | data.pipeline:48 | XLV: No new bars available yet.
+2026-09-07 13:01:41 | INFO     | data.pipeline:89 | XLI: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:41 | INFO     | data.pipeline:48 | XLI: No new bars available yet.
+2026-09-07 13:01:41 | INFO     | data.pipeline:48 | XLI: No new bars available yet.
+2026-09-07 13:01:41 | INFO     | data.pipeline:89 | XLY: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:41 | INFO     | data.pipeline:48 | XLY: No new bars available yet.
+2026-09-07 13:01:41 | INFO     | data.pipeline:48 | XLY: No new bars available yet.
+2026-09-07 13:01:41 | INFO     | data.pipeline:89 | XLP: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:41 | INFO     | data.pipeline:48 | XLP: No new bars available yet.
+2026-09-07 13:01:41 | INFO     | data.pipeline:48 | XLP: No new bars available yet.
+2026-09-07 13:01:41 | INFO     | data.pipeline:89 | XLB: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:42 | INFO     | data.pipeline:48 | XLB: No new bars available yet.
+2026-09-07 13:01:42 | INFO     | data.pipeline:48 | XLB: No new bars available yet.
+2026-09-07 13:01:42 | INFO     | data.pipeline:89 | XLRE: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:42 | INFO     | data.pipeline:48 | XLRE: No new bars available yet.
+2026-09-07 13:01:45 | INFO     | data.pipeline:48 | XLRE: No new bars available yet.
+2026-09-07 13:01:45 | INFO     | data.pipeline:89 | XLC: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:45 | INFO     | data.pipeline:48 | XLC: No new bars available yet.
+2026-09-07 13:01:45 | INFO     | data.pipeline:48 | XLC: No new bars available yet.
+2026-09-07 13:01:45 | INFO     | data.pipeline:89 | XLU: Backfilling 2016-09-09 -> 2020-07-27
+2026-09-07 13:01:45 | INFO     | data.pipeline:48 | XLU: No new bars available yet.
+2026-09-07 13:01:45 | INFO     | data.pipeline:48 | XLU: No new bars available yet.
+2026-09-07 13:01:45 | INFO     | data.pipeline:19 | Database ready at: C:\Users\benon\OneDrive - Princeton University\Desktop\tradingbot\data\market_data.db
+2026-09-07 13:01:45 | INFO     | data.pipeline:89 | SPY: Backfilling 2016-09-09 -> 2018-11-01
+2026-09-07 13:01:46 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-09-07 13:01:46 | INFO     | data.pipeline:48 | SPY: No new bars available yet.
+2026-09-07 13:01:46 | INFO     | strategy.regime:40 | Market regime: TRENDING_UP | SPY $770.18 | SMA50 $756.76 | SMA200 $711.86 | RSI 55.7
+2026-09-07 13:01:46 | INFO     | strategy.scanner:108 | Momentum scan: 63 symbols | Regime: TRENDING_UP
+2026-09-07 13:01:46 | INFO     | strategy.scanner:47 | Scanning 63 symbols...
+2026-09-07 13:01:47 | INFO     | utils.broker:18 | Connected to Alpaca [PAPER]
+2026-09-07 13:01:47 | INFO     | utils.broker:19 | Portfolio value : $103,935.22
+2026-09-07 13:01:47 | INFO     | utils.broker:20 | Cash            : $5,076.38
+2026-09-07 13:01:47 | INFO     | utils.broker:21 | Buying power    : $297,110.27
+2026-09-07 13:01:47 | INFO     | strategy.executor:291 | XLI: Initialised missing state from broker position.
+2026-09-07 16:14:59 | ERROR    | utils.broker:23 | Failed to connect: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000018EC2395970>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))

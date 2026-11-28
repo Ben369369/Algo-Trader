@@ -133,7 +133,7 @@ def _print_top_trades(trades_df, label, n=10):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Backtesting CLI (live-mirror engine)")
+    parser = argparse.ArgumentParser(description="Historical daily research backtest")
     parser.add_argument("--capital",  type=float, default=INITIAL_CAPITAL)
     parser.add_argument("--strategy", choices=[*CASES.keys(), "all"],
                         default="composite")
@@ -145,7 +145,8 @@ def main():
     db_path = Path(args.db) if args.db else Config.DB_PATH
     run_names = list(CASES.keys()) if args.strategy == "all" else [args.strategy]
 
-    print(f"\nRunning live-mirror backtest with ${args.capital:,.0f} starting capital ...")
+    print(f"\nRunning daily research backtest with ${args.capital:,.0f} starting capital ...")
+    print('WARNING: This model does not validate the new execution/risk controls. See SAFETY_CHANGES.md.')
     print(f"Data: {db_path}")
 
     all_results = []

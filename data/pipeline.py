@@ -69,9 +69,6 @@ class DataPipeline:
         target_start = end_date - timedelta(days=365 * Config.LOOKBACK_YEARS)
 
         if force_full:
-            with sqlite3.connect(Config.DB_PATH) as conn:
-                conn.execute("DELETE FROM ohlcv WHERE symbol=?", (symbol,))
-                conn.commit()
             logger.info(f"{symbol}: Full refetch from {target_start.date()}")
             return self._fetch_range(symbol, target_start, end_date)
 
@@ -90,7 +87,9 @@ class DataPipeline:
             total += self._fetch_range(symbol, target_start, first_dt - timedelta(days=1))
 
         # Incremental fetch forward
-        start_date = datetime.fromisoformat(last_stored[:10]) + timedelta(days=1)
+        # Re-fetch the recent tail: today's cached bar may have been partial.
+        # INSERT OR REPLACE finalizes it on the following session.
+        start_date = datetime.fromisoformat(last_stored[:10]) - timedelta(days=7)
         if start_date.date() <= end_date.date():
             total += self._fetch_range(symbol, start_date, end_date)
         else:
@@ -134,9 +133,11 @@ class DataPipeline:
         return pd.DataFrame(records)
 
     def get_latest_bars(self, symbol, n=5):
+        from utils.execution import trading_date
         with sqlite3.connect(Config.DB_PATH) as conn:
             df = pd.read_sql_query(
-                "SELECT * FROM ohlcv WHERE symbol=? ORDER BY timestamp DESC LIMIT ?",
-                conn, params=(symbol, n)
+                "SELECT * FROM ohlcv WHERE symbol=? AND substr(timestamp,1,10) < ? "
+                "ORDER BY timestamp DESC LIMIT ?",
+                conn, params=(symbol, trading_date(), n)
             )
         return df.sort_values("timestamp").reset_index(drop=True)

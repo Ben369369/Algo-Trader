@@ -1,26 +1,43 @@
 {
-  "JPM": {
-    "entry_date": "2026-06-18",
-    "entry_price": 336.89,
-    "stop_price": 323.64,
-    "target_price": 370.58,
-    "high_water_mark": 336.89,
+  "COP": {
+    "entry_date": "2026-08-26",
+    "entry_price": 125.483476,
+    "stop_price": 117.95,
+    "target_price": 150.58,
+    "high_water_mark": 134.25,
     "strategy": "momentum"
   },
-  "JNJ": {
-    "entry_date": "2026-06-23",
-    "entry_price": 235.84,
-    "stop_price": 226.65,
-    "target_price": 259.42,
-    "high_water_mark": 235.84,
+  "SLB": {
+    "entry_date": "2026-08-26",
+    "entry_price": 53.468376,
+    "stop_price": 50.26,
+    "target_price": 64.16,
+    "high_water_mark": 57.505,
     "strategy": "momentum"
   },
-  "KO": {
-    "entry_date": "2026-06-23",
-    "entry_price": 80.15,
-    "stop_price": 77.18,
-    "target_price": 88.17,
-    "high_water_mark": 80.15,
+  "TGT": {
+    "entry_date": "2026-08-26",
+    "entry_price": 159.082615,
+    "stop_price": 149.54,
+    "target_price": 190.9,
+    "high_water_mark": 164.35,
     "strategy": "momentum"
+  },
+  "TMO": {
+    "entry_date": "2026-08-26",
+    "entry_price": 616.686875,
+    "stop_price": 579.69,
+    "target_price": 740.02,
+    "high_water_mark": 630.49,
+    "strategy": "momentum"
+  },
+  "XLI": {
+    "entry_date": "2026-09-07",
+    "entry_price": 182.75,
+    "stop_price": 171.78,
+    "target_price": 219.3,
+    "high_water_mark": 182.75,
+    "strategy": "sector_etf",
+    "is_sector_etf": true
   }
 }

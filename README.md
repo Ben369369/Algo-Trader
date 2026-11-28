@@ -1,4 +1,14 @@
 # Algo-Trader
+
+## September 2026 safety release
+
+The paper-trading update adds durable order intents, bounded limit entries, shared cash and exposure budgets, persistent drawdown tracking, fill-aware exits and supplemental stock stop coverage. Pyramiding is disabled. Run only one trading owner per account; keep Windows scheduled launchers disabled when EC2 manages the account.
+
+All 35 offline regression tests passed on Windows and Ubuntu. Run `python -m pytest tests -q` to verify locally and `python verify_deployment.py` for a GET-only paper-account preflight. Build the source-only deployment archive with `python build_safety_package.py`.
+
+Read [safety changes](SAFETY_CHANGES.md), [deployment instructions](DEPLOY_SAFETY_UPDATE.md) and [operations notes](OPERATIONS.md). These describe the current implementation and supersede the historical overview below. In particular, the legacy daily backtest does not simulate the new execution lifecycle or shared portfolio limits, and its earlier approximately 14% CAGR does not validate this release or predict future returns.
+
+## Historical strategy overview
 Automated stock trading bot built in Python. Connects to Alpaca's brokerage API and runs a regime-switching multi-strategy portfolio — sector ETF rotation, breakout momentum, and short-horizon mean reversion — with full risk management, a SQLite data pipeline, a live-mirror backtesting engine, and paper trading mode.
 
 ## How It Works
