@@ -4,3 +4,11 @@ __pycache__/
 *.pyc
 .claude/
 config/google_creds.json
+audit_results/
+alpaca-audit-export.json
+tradingbot-*.tar.gz
+data/order_intents.db*
+data/execution.lock
+.pytest_cache/
+safety-update-manifest.json
+data/entries_ran_*.lock

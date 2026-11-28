@@ -37,18 +37,19 @@ def _fetch_nearest_earnings(symbol: str, today: datetime.date):
         # yfinance >= 1.0: calendar is a dict  e.g. {'Earnings Date': [Timestamp, ...], ...}
         if isinstance(cal, dict):
             raw = cal.get("Earnings Date", [])
-            dates = [d for d in raw if hasattr(d, "date")]
+            dates = [d.date() if isinstance(d, datetime.datetime) else d
+                     for d in raw if isinstance(d, datetime.date)]
         # older yfinance: calendar is a DataFrame with dates as columns
         elif hasattr(cal, "columns"):
-            dates = list(cal.columns)
+            dates = [d.date() if isinstance(d, datetime.datetime) else d
+                     for d in cal.columns if isinstance(d, datetime.date)]
         else:
             return None
 
         if not dates:
             return None
 
-        nearest = min(dates, key=lambda d: abs((d.date() - today).days))
-        return nearest.date()
+        return min(dates, key=lambda d: abs((d - today).days))
     except Exception as e:
         logger.debug(f"{symbol}: Earnings fetch failed ({e})")
         return None
